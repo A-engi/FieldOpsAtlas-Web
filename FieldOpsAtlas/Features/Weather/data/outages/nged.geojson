@@ -1,17 +1,17 @@
 {
   "type": "FeatureCollection",
   "provider": "nged",
-  "generatedAt": "2026-12-11T19:59:41.408Z",
+  "generatedAt": "2026-12-26T21:05:14.343Z",
   "stale": false,
   "features": [
     {
       "type": "Feature",
-      "id": "nged:current:incd-120772-l",
+      "id": "nged:current:incd-122305-l",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -5.276299,
-          50.11118
+          -2.973794,
+          51.12756
         ]
       },
       "properties": {
@@ -20,202 +20,72 @@
         "feedIds": [
           "live"
         ],
-        "reference": "INCD-120772-l",
+        "reference": "INCD-122305-l",
         "category": "current",
         "status": "In Progress",
-        "type": "LV UNDERGROUND",
-        "area": "TR13 0SN",
+        "type": "LV GENERIC",
+        "area": "TA6 4ER, TA6 4UT, TA6 4XA, TA6 4UR",
         "areas": [
-          "TR13 0SN"
+          "TA6 4ER, TA6 4UT, TA6 4XA, TA6 4UR"
         ],
         "postcodes": [
-          "TR13 0SN"
+          "TA6 4ER",
+          "TA6 4UT",
+          "TA6 4XA",
+          "TA6 4UR"
         ],
         "groupedLocations": [
           {
-            "area": "TR13 0SN",
-            "lat": 50.111684,
-            "lon": -5.276707,
-            "reference": "INCD-120772-l",
+            "area": "TA6 4ER",
+            "lat": 51.128043,
+            "lon": -2.972698,
+            "reference": "INCD-122305-l",
             "status": "In Progress",
-            "type": "LV UNDERGROUND"
+            "type": "LV GENERIC"
+          },
+          {
+            "area": "TA6 4UT",
+            "lat": 51.12889,
+            "lon": -2.973687,
+            "reference": "INCD-122305-l",
+            "status": "In Progress",
+            "type": "LV GENERIC"
+          },
+          {
+            "area": "TA6 4XA",
+            "lat": 51.128966,
+            "lon": -2.97206,
+            "reference": "INCD-122305-l",
+            "status": "In Progress",
+            "type": "LV GENERIC"
+          },
+          {
+            "area": "TA6 4UR",
+            "lat": 51.129256,
+            "lon": -2.973966,
+            "reference": "INCD-122305-l",
+            "status": "In Progress",
+            "type": "LV GENERIC"
           }
         ],
-        "startedAt": "2026-12-11T15:45:00.000Z",
-        "restoreAt": "2026-12-12T02:00:00.000Z",
-        "restoreAtText": "",
-        "updatedAt": null,
-        "officialUrl": "https://powercuts.nationalgrid.co.uk/power-cut-map",
-        "locationQuality": "published_point",
-        "rawRecordCount": 1,
-        "coordinateSpreadKm": 0
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "nged:current:incd-80110-p",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.157291,
-          53.0324
-        ]
-      },
-      "properties": {
-        "providerId": "nged",
-        "provider": "National Grid ED",
-        "feedIds": [
-          "live"
-        ],
-        "reference": "INCD-80110-p",
-        "category": "current",
-        "status": "In Progress",
-        "type": "LV UNDERGROUND",
-        "area": "ST1 6SA, ST1 6SD, ST1 6RY, ST1 6RT, ST1 6RW, ST1 6SE, ST1 6SA",
-        "areas": [
-          "ST1 6SA, ST1 6SD, ST1 6RY, ST1 6RT, ST1 6RW, ST1 6SE, ST1 6SA"
-        ],
-        "postcodes": [
-          "ST1 6SA",
-          "ST1 6SD",
-          "ST1 6RY",
-          "ST1 6RT",
-          "ST1 6RW",
-          "ST1 6SE"
-        ],
-        "groupedLocations": [
-          {
-            "area": "ST1 6SA",
-            "lat": 53.03247,
-            "lon": -2.157857,
-            "reference": "INCD-80110-p",
-            "status": "In Progress",
-            "type": "LV UNDERGROUND"
-          },
-          {
-            "area": "ST1 6SD",
-            "lat": 53.033012,
-            "lon": -2.155995,
-            "reference": "INCD-80110-p",
-            "status": "In Progress",
-            "type": "LV UNDERGROUND"
-          },
-          {
-            "area": "ST1 6RY",
-            "lat": 53.033702,
-            "lon": -2.157638,
-            "reference": "INCD-80110-p",
-            "status": "In Progress",
-            "type": "LV UNDERGROUND"
-          },
-          {
-            "area": "ST1 6RT",
-            "lat": 53.033326,
-            "lon": -2.156712,
-            "reference": "INCD-80110-p",
-            "status": "In Progress",
-            "type": "LV UNDERGROUND"
-          },
-          {
-            "area": "ST1 6RW",
-            "lat": 53.033091,
-            "lon": -2.15777,
-            "reference": "INCD-80110-p",
-            "status": "In Progress",
-            "type": "LV UNDERGROUND"
-          },
-          {
-            "area": "ST1 6SE",
-            "lat": 53.032489,
-            "lon": -2.156947,
-            "reference": "INCD-80110-p",
-            "status": "In Progress",
-            "type": "LV UNDERGROUND"
-          }
-        ],
-        "startedAt": "2026-12-11T06:54:00.000Z",
-        "restoreAt": "2026-12-12T00:30:00.000Z",
-        "restoreAtText": "",
-        "updatedAt": null,
-        "officialUrl": "https://powercuts.nationalgrid.co.uk/power-cut-map",
-        "locationQuality": "published_point",
-        "rawRecordCount": 6,
-        "coordinateSpreadKm": 0.083
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "nged:current:incd-366421-f",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.875013,
-          52.49874
-        ]
-      },
-      "properties": {
-        "providerId": "nged",
-        "provider": "National Grid ED",
-        "feedIds": [
-          "live"
-        ],
-        "reference": "INCD-366421-f",
-        "category": "current",
-        "status": "In Progress",
-        "type": "LV UNDERGROUND",
-        "area": "B7 5EH, B7 5EA, B7 5EE",
-        "areas": [
-          "B7 5EH, B7 5EA, B7 5EE"
-        ],
-        "postcodes": [
-          "B7 5EH",
-          "B7 5EA",
-          "B7 5EE"
-        ],
-        "groupedLocations": [
-          {
-            "area": "B7 5EH",
-            "lat": 52.498349,
-            "lon": -1.87501,
-            "reference": "INCD-366421-f",
-            "status": "In Progress",
-            "type": "LV UNDERGROUND"
-          },
-          {
-            "area": "B7 5EA",
-            "lat": 52.497875,
-            "lon": -1.876529,
-            "reference": "INCD-366421-f",
-            "status": "In Progress",
-            "type": "LV UNDERGROUND"
-          },
-          {
-            "area": "B7 5EE",
-            "lat": 52.499375,
-            "lon": -1.875641,
-            "reference": "INCD-366421-f",
-            "status": "In Progress",
-            "type": "LV UNDERGROUND"
-          }
-        ],
-        "startedAt": "2026-12-11T14:55:00.000Z",
+        "startedAt": "2026-12-25T08:36:00.000Z",
         "restoreAt": null,
         "restoreAtText": "",
         "updatedAt": null,
         "officialUrl": "https://powercuts.nationalgrid.co.uk/power-cut-map",
         "locationQuality": "published_point",
-        "rawRecordCount": 3,
-        "coordinateSpreadKm": 0.094
+        "rawRecordCount": 4,
+        "coordinateSpreadKm": 0.088
       }
     },
     {
       "type": "Feature",
-      "id": "nged:current:incd-81213-m",
+      "id": "nged:current:incd-67957-f",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -2.016077,
-          52.39365
+          -3.198142,
+          51.66557
         ]
       },
       "properties": {
@@ -224,54 +94,55 @@
         "feedIds": [
           "live"
         ],
-        "reference": "INCD-81213-m",
+        "reference": "INCD-67957-f",
         "category": "current",
         "status": "In Progress",
-        "type": "LV FUSE",
-        "area": "B45 9JN, B45 9JA",
+        "type": "LV UNDERGROUND",
+        "area": "NP12 1JJ, NP12 1ED, NP12 1DT",
         "areas": [
-          "B45 9JN, B45 9JA"
+          "NP12 1JJ, NP12 1ED, NP12 1DT"
         ],
         "postcodes": [
-          "B45 9JN",
-          "B45 9JA"
+          "NP12 1JJ",
+          "NP12 1ED",
+          "NP12 1DT"
         ],
         "groupedLocations": [
           {
-            "area": "B45 9JN",
-            "lat": 52.394156,
-            "lon": -2.016553,
-            "reference": "INCD-81213-m",
+            "area": "NP12 1ED",
+            "lat": 51.66423,
+            "lon": -3.198318,
+            "reference": "INCD-67957-f",
             "status": "In Progress",
-            "type": "LV FUSE"
+            "type": "LV UNDERGROUND"
           },
           {
-            "area": "B45 9JA",
-            "lat": 52.393248,
-            "lon": -2.017596,
-            "reference": "INCD-81213-m",
+            "area": "NP12 1DT",
+            "lat": 51.662801,
+            "lon": -3.199957,
+            "reference": "INCD-67957-f",
             "status": "In Progress",
-            "type": "LV FUSE"
+            "type": "LV UNDERGROUND"
           }
         ],
-        "startedAt": "2026-12-11T19:15:00.000Z",
+        "startedAt": "2026-12-25T06:23:00.000Z",
         "restoreAt": null,
         "restoreAtText": "",
         "updatedAt": null,
         "officialUrl": "https://powercuts.nationalgrid.co.uk/power-cut-map",
         "locationQuality": "published_point",
         "rawRecordCount": 2,
-        "coordinateSpreadKm": 0.062
+        "coordinateSpreadKm": 0.098
       }
     },
     {
       "type": "Feature",
-      "id": "nged:current:incd-80132-p",
+      "id": "nged:current:incd-81872-m",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -2.367168,
-          52.17449
+          -2.120211,
+          53.07159
         ]
       },
       "properties": {
@@ -280,147 +151,75 @@
         "feedIds": [
           "live"
         ],
-        "reference": "INCD-80132-p",
+        "reference": "INCD-81872-m",
+        "category": "current",
+        "status": "In Progress",
+        "type": "LV UNDERGROUND",
+        "area": "ST9 9DQ, ST9 9DQ",
+        "areas": [
+          "ST9 9DQ, ST9 9DQ"
+        ],
+        "postcodes": [
+          "ST9 9DQ"
+        ],
+        "groupedLocations": [
+          {
+            "area": "ST9 9DQ",
+            "lat": 53.071104,
+            "lon": -2.120328,
+            "reference": "INCD-81872-m",
+            "status": "In Progress",
+            "type": "LV UNDERGROUND"
+          }
+        ],
+        "startedAt": "2026-12-25T00:22:00.000Z",
+        "restoreAt": "2026-12-25T10:00:00.000Z",
+        "restoreAtText": "",
+        "updatedAt": null,
+        "officialUrl": "https://powercuts.nationalgrid.co.uk/power-cut-map",
+        "locationQuality": "published_point",
+        "rawRecordCount": 1,
+        "coordinateSpreadKm": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "nged:current:incd-81881-m",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.233387,
+          51.65435
+        ]
+      },
+      "properties": {
+        "providerId": "nged",
+        "provider": "National Grid ED",
+        "feedIds": [
+          "live"
+        ],
+        "reference": "INCD-81881-m",
         "category": "current",
         "status": "In Progress",
         "type": "LV OVERHEAD",
-        "area": "WR6 5HJ, WR6 5HW, WR6 5HZ, WR6 5HH, WR6 5HQ, WR6 5HX, WR6 5HY, WR6 5EZ, WR6 5HL",
+        "area": "GL8 8YJ",
         "areas": [
-          "WR6 5HJ, WR6 5HW, WR6 5HZ, WR6 5HH, WR6 5HQ, WR6 5HX, WR6 5HY, WR6 5EZ, WR6 5HL"
+          "GL8 8YJ"
         ],
         "postcodes": [
-          "WR6 5HJ",
-          "WR6 5HW",
-          "WR6 5HZ",
-          "WR6 5HH",
-          "WR6 5HQ",
-          "WR6 5HX",
-          "WR6 5HY",
-          "WR6 5EZ",
-          "WR6 5HL"
+          "GL8 8YJ"
         ],
         "groupedLocations": [
           {
-            "area": "WR6 5HJ",
-            "lat": 52.175662,
-            "lon": -2.369092,
-            "reference": "INCD-80132-p",
-            "status": "In Progress",
-            "type": "LV OVERHEAD"
-          },
-          {
-            "area": "WR6 5HW",
-            "lat": 52.174902,
-            "lon": -2.367813,
-            "reference": "INCD-80132-p",
-            "status": "In Progress",
-            "type": "LV OVERHEAD"
-          },
-          {
-            "area": "WR6 5HZ",
-            "lat": 52.175329,
-            "lon": -2.366574,
-            "reference": "INCD-80132-p",
-            "status": "In Progress",
-            "type": "LV OVERHEAD"
-          },
-          {
-            "area": "WR6 5HH",
-            "lat": 52.173846,
-            "lon": -2.369281,
-            "reference": "INCD-80132-p",
-            "status": "In Progress",
-            "type": "LV OVERHEAD"
-          },
-          {
-            "area": "WR6 5HQ",
-            "lat": 52.17469,
-            "lon": -2.366539,
-            "reference": "INCD-80132-p",
-            "status": "In Progress",
-            "type": "LV OVERHEAD"
-          },
-          {
-            "area": "WR6 5HX",
-            "lat": 52.176598,
-            "lon": -2.369026,
-            "reference": "INCD-80132-p",
-            "status": "In Progress",
-            "type": "LV OVERHEAD"
-          },
-          {
-            "area": "WR6 5HY",
-            "lat": 52.175021,
-            "lon": -2.364422,
-            "reference": "INCD-80132-p",
-            "status": "In Progress",
-            "type": "LV OVERHEAD"
-          },
-          {
-            "area": "WR6 5EZ",
-            "lat": 52.167277,
-            "lon": -2.373979,
-            "reference": "INCD-80132-p",
-            "status": "In Progress",
-            "type": "LV OVERHEAD"
-          },
-          {
-            "area": "WR6 5HL",
-            "lat": 52.175982,
-            "lon": -2.36753,
-            "reference": "INCD-80132-p",
+            "area": "GL8 8YJ",
+            "lat": 51.652538,
+            "lon": -2.231899,
+            "reference": "INCD-81881-m",
             "status": "In Progress",
             "type": "LV OVERHEAD"
           }
         ],
-        "startedAt": "2026-12-11T15:14:00.000Z",
-        "restoreAt": null,
-        "restoreAtText": "",
-        "updatedAt": null,
-        "officialUrl": "https://powercuts.nationalgrid.co.uk/power-cut-map",
-        "locationQuality": "published_point",
-        "rawRecordCount": 9,
-        "coordinateSpreadKm": 0.88
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "nged:current:incd-78771-p",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.412876,
-          51.55255
-        ]
-      },
-      "properties": {
-        "providerId": "nged",
-        "provider": "National Grid ED",
-        "feedIds": [
-          "live"
-        ],
-        "reference": "INCD-78771-p",
-        "category": "current",
-        "status": "Emergency",
-        "type": "EHV UNDERGROUND",
-        "area": "GL12 8LD",
-        "areas": [
-          "GL12 8LD"
-        ],
-        "postcodes": [
-          "GL12 8LD"
-        ],
-        "groupedLocations": [
-          {
-            "area": "GL12 8LD",
-            "lat": 51.592181,
-            "lon": -2.416265,
-            "reference": "INCD-78771-p",
-            "status": "Emergency",
-            "type": "EHV UNDERGROUND"
-          }
-        ],
-        "startedAt": "2026-12-02T16:51:00.000Z",
+        "startedAt": "2026-12-25T06:36:00.000Z",
         "restoreAt": null,
         "restoreAtText": "",
         "updatedAt": null,
@@ -432,12 +231,12 @@
     },
     {
       "type": "Feature",
-      "id": "nged:current:incd-81205-m",
+      "id": "nged:current:incd-81794-m",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -2.355345,
-          51.63789
+          -2.119053,
+          52.46139
         ]
       },
       "properties": {
@@ -446,230 +245,45 @@
         "feedIds": [
           "live"
         ],
-        "reference": "INCD-81205-m",
-        "category": "current",
-        "status": "In Progress",
-        "type": "LV GENERIC",
-        "area": "GL12 7DH, GL12 7DF, GL12 7BX, GL12 7DE, GL12 7DL, GL12 7BT, GL12 7BZ",
-        "areas": [
-          "GL12 7DH, GL12 7DF, GL12 7BX, GL12 7DE, GL12 7DL, GL12 7BT, GL12 7BZ"
-        ],
-        "postcodes": [
-          "GL12 7DH",
-          "GL12 7DF",
-          "GL12 7BX",
-          "GL12 7DE",
-          "GL12 7DL",
-          "GL12 7BT",
-          "GL12 7BZ"
-        ],
-        "groupedLocations": [
-          {
-            "area": "GL12 7DH",
-            "lat": 51.639149,
-            "lon": -2.351465,
-            "reference": "INCD-81205-m",
-            "status": "In Progress",
-            "type": "LV GENERIC"
-          },
-          {
-            "area": "GL12 7DF",
-            "lat": 51.638601,
-            "lon": -2.35412,
-            "reference": "INCD-81205-m",
-            "status": "In Progress",
-            "type": "LV GENERIC"
-          },
-          {
-            "area": "GL12 7BX",
-            "lat": 51.637994,
-            "lon": -2.352728,
-            "reference": "INCD-81205-m",
-            "status": "In Progress",
-            "type": "LV GENERIC"
-          },
-          {
-            "area": "GL12 7DE",
-            "lat": 51.63817,
-            "lon": -2.354146,
-            "reference": "INCD-81205-m",
-            "status": "In Progress",
-            "type": "LV GENERIC"
-          },
-          {
-            "area": "GL12 7DL",
-            "lat": 51.638605,
-            "lon": -2.352805,
-            "reference": "INCD-81205-m",
-            "status": "In Progress",
-            "type": "LV GENERIC"
-          },
-          {
-            "area": "GL12 7BT",
-            "lat": 51.637689,
-            "lon": -2.352523,
-            "reference": "INCD-81205-m",
-            "status": "In Progress",
-            "type": "LV GENERIC"
-          }
-        ],
-        "startedAt": "2026-12-11T16:45:00.000Z",
-        "restoreAt": null,
-        "restoreAtText": "",
-        "updatedAt": null,
-        "officialUrl": "https://powercuts.nationalgrid.co.uk/power-cut-map",
-        "locationQuality": "published_point",
-        "rawRecordCount": 6,
-        "coordinateSpreadKm": 0.135
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "nged:current:incd-17892-n",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.27832,
-          52.02537
-        ]
-      },
-      "properties": {
-        "providerId": "nged",
-        "provider": "National Grid ED",
-        "feedIds": [
-          "live"
-        ],
-        "reference": "INCD-17892-n",
-        "category": "current",
-        "status": "In Progress",
-        "type": "LV GENERIC",
-        "area": "OX17 3SF",
-        "areas": [
-          "OX17 3SF"
-        ],
-        "postcodes": [
-          "OX17 3SF"
-        ],
-        "groupedLocations": [
-          {
-            "area": "OX17 3SF",
-            "lat": 52.024401,
-            "lon": -1.278344,
-            "reference": "INCD-17892-n",
-            "status": "In Progress",
-            "type": "LV GENERIC"
-          }
-        ],
-        "startedAt": "2026-12-11T09:20:00.000Z",
-        "restoreAt": null,
-        "restoreAtText": "",
-        "updatedAt": null,
-        "officialUrl": "https://powercuts.nationalgrid.co.uk/power-cut-map",
-        "locationQuality": "published_point",
-        "rawRecordCount": 1,
-        "coordinateSpreadKm": 0
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "nged:current:incd-145381-h",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -1.257365,
-          53.07799
-        ]
-      },
-      "properties": {
-        "providerId": "nged",
-        "provider": "National Grid ED",
-        "feedIds": [
-          "live"
-        ],
-        "reference": "INCD-145381-h",
+        "reference": "INCD-81794-m",
         "category": "current",
         "status": "Awaiting",
-        "type": "LV GENERIC",
-        "area": "NG17 9JG, NG17 9JH, NG17 9JE, NG17 9JD, NG17 9JJ, NG17 9JN",
+        "type": "HV GENERIC",
+        "area": "DY9 7AW",
         "areas": [
-          "NG17 9JG, NG17 9JH, NG17 9JE, NG17 9JD, NG17 9JJ, NG17 9JN"
+          "DY9 7AW"
         ],
         "postcodes": [
-          "NG17 9JG",
-          "NG17 9JH",
-          "NG17 9JE",
-          "NG17 9JD",
-          "NG17 9JJ",
-          "NG17 9JN"
+          "DY9 7AW"
         ],
         "groupedLocations": [
           {
-            "area": "NG17 9JG",
-            "lat": 53.079204,
-            "lon": -1.25979,
-            "reference": "INCD-145381-h",
+            "area": "DY9 7AW",
+            "lat": 52.461253,
+            "lon": -2.119665,
+            "reference": "INCD-81794-m",
             "status": "Awaiting",
-            "type": "LV GENERIC"
-          },
-          {
-            "area": "NG17 9JH",
-            "lat": 53.07901,
-            "lon": -1.260346,
-            "reference": "INCD-145381-h",
-            "status": "Awaiting",
-            "type": "LV GENERIC"
-          },
-          {
-            "area": "NG17 9JE",
-            "lat": 53.077641,
-            "lon": -1.258608,
-            "reference": "INCD-145381-h",
-            "status": "Awaiting",
-            "type": "LV GENERIC"
-          },
-          {
-            "area": "NG17 9JD",
-            "lat": 53.077711,
-            "lon": -1.258174,
-            "reference": "INCD-145381-h",
-            "status": "Awaiting",
-            "type": "LV GENERIC"
-          },
-          {
-            "area": "NG17 9JJ",
-            "lat": 53.079149,
-            "lon": -1.258194,
-            "reference": "INCD-145381-h",
-            "status": "Awaiting",
-            "type": "LV GENERIC"
-          },
-          {
-            "area": "NG17 9JN",
-            "lat": 53.079408,
-            "lon": -1.257966,
-            "reference": "INCD-145381-h",
-            "status": "Awaiting",
-            "type": "LV GENERIC"
+            "type": "HV GENERIC"
           }
         ],
-        "startedAt": "2026-12-11T19:49:00.000Z",
+        "startedAt": "2026-12-23T18:03:00.000Z",
         "restoreAt": null,
         "restoreAtText": "",
         "updatedAt": null,
         "officialUrl": "https://powercuts.nationalgrid.co.uk/power-cut-map",
         "locationQuality": "published_point",
-        "rawRecordCount": 6,
-        "coordinateSpreadKm": 0.117
+        "rawRecordCount": 1,
+        "coordinateSpreadKm": 0
       }
     },
     {
       "type": "Feature",
-      "id": "nged:current:incd-17700-n",
+      "id": "nged:current:incd-81882-m",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.9599446,
-          53.26173
+          -2.063991,
+          52.14494
         ]
       },
       "properties": {
@@ -678,206 +292,424 @@
         "feedIds": [
           "live"
         ],
-        "reference": "INCD-17700-n",
+        "reference": "INCD-81882-m",
         "category": "current",
         "status": "In Progress",
-        "type": "HV DAMAGE",
-        "area": "DN22 0RQ, DN22 0RA, DN22 0RD, DN22 0RQ, DN22 0PA, DN22 0FR, DN22 0RB, NG22 0RT, DN22 0PB, DN22 0RF, DN22 0RE, DN22 0LB, DN22 0QZ, DN22 0LL, DN22 0LH, DN22 0RU, NG22 0RN, DN22 0EF, DN22 0PS, DN22 0NA, NG22 0RS",
+        "type": "HV GENERIC",
+        "area": "WR10 2LL, WR10 2LJ, WR10 2LN, WR10 2LF, WR10 2HN, WR10 2LH, WR10 2LQ, WR10 2LB, WR10 2LF, WR10 2LQ, WR7 4NU, WR10 2LG, WR10 2LS, WR10 2LH, WR7 4NZ, WR7 4II, WR10 2HN, WR10 2LL, WR7 4PD, WR10 2RF",
         "areas": [
-          "DN22 0RQ, DN22 0RA, DN22 0RD, DN22 0RQ, DN22 0PA, DN22 0FR, DN22 0RB, NG22 0RT, DN22 0PB, DN22 0RF, DN22 0RE, DN22 0LB, DN22 0QZ, DN22 0LL, DN22 0LH, DN22 0RU, NG22 0RN, DN22 0EF, DN22 0PS, DN22 0NA, NG22 0RS"
+          "WR10 2LL, WR10 2LJ, WR10 2LN, WR10 2LF, WR10 2HN, WR10 2LH, WR10 2LQ, WR10 2LB, WR10 2LF, WR10 2LQ, WR7 4NU, WR10 2LG, WR10 2LS, WR10 2LH, WR7 4NZ, WR7 4II, WR10 2HN, WR10 2LL, WR7 4PD, WR10 2RF"
         ],
         "postcodes": [
-          "DN22 0RQ",
-          "DN22 0RA",
-          "DN22 0RD",
-          "DN22 0PA",
-          "DN22 0FR",
-          "DN22 0RB",
-          "NG22 0RT",
-          "DN22 0PB",
-          "DN22 0RF",
-          "DN22 0RE",
-          "DN22 0LB",
-          "DN22 0QZ",
-          "DN22 0LL",
-          "DN22 0LH",
-          "DN22 0RU",
-          "NG22 0RN",
-          "DN22 0EF",
-          "DN22 0PS",
-          "DN22 0NA",
-          "NG22 0RS"
+          "WR10 2LL",
+          "WR10 2LJ",
+          "WR10 2LN",
+          "WR10 2LF",
+          "WR10 2HN",
+          "WR10 2LH",
+          "WR10 2LQ",
+          "WR10 2LB",
+          "WR7 4NU",
+          "WR10 2LG",
+          "WR10 2LS",
+          "WR7 4NZ",
+          "WR7 4II",
+          "WR7 4PD",
+          "WR10 2RF"
         ],
         "groupedLocations": [
           {
-            "area": "DN22 0RQ",
-            "lat": 53.290094,
-            "lon": -0.881726,
-            "reference": "INCD-17700-n",
+            "area": "WR10 2LL",
+            "lat": 52.167876,
+            "lon": -2.054864,
+            "reference": "INCD-81882-m",
             "status": "In Progress",
-            "type": "HV DAMAGE"
+            "type": "HV GENERIC"
           },
           {
-            "area": "DN22 0RA",
-            "lat": 53.277909,
-            "lon": -0.881249,
-            "reference": "INCD-17700-n",
+            "area": "WR10 2LJ",
+            "lat": 52.168451,
+            "lon": -2.055684,
+            "reference": "INCD-81882-m",
             "status": "In Progress",
-            "type": "HV DAMAGE"
+            "type": "HV GENERIC"
           },
           {
-            "area": "DN22 0RD",
-            "lat": 53.285984,
-            "lon": -0.877678,
-            "reference": "INCD-17700-n",
+            "area": "WR10 2LN",
+            "lat": 52.163652,
+            "lon": -2.052754,
+            "reference": "INCD-81882-m",
             "status": "In Progress",
-            "type": "HV DAMAGE"
+            "type": "HV GENERIC"
           },
           {
-            "area": "DN22 0PA",
-            "lat": 53.293463,
-            "lon": -0.874767,
-            "reference": "INCD-17700-n",
+            "area": "WR10 2LF",
+            "lat": 52.15247,
+            "lon": -2.066158,
+            "reference": "INCD-81882-m",
             "status": "In Progress",
-            "type": "HV DAMAGE"
+            "type": "HV GENERIC"
           },
           {
-            "area": "DN22 0FR",
-            "lat": 53.284631,
-            "lon": -0.875314,
-            "reference": "INCD-17700-n",
+            "area": "WR10 2HN",
+            "lat": 52.168419,
+            "lon": -2.046487,
+            "reference": "INCD-81882-m",
             "status": "In Progress",
-            "type": "HV DAMAGE"
+            "type": "HV GENERIC"
           },
           {
-            "area": "DN22 0RB",
-            "lat": 53.283365,
-            "lon": -0.901446,
-            "reference": "INCD-17700-n",
+            "area": "WR10 2LH",
+            "lat": 52.17169,
+            "lon": -2.049576,
+            "reference": "INCD-81882-m",
             "status": "In Progress",
-            "type": "HV DAMAGE"
+            "type": "HV GENERIC"
           },
           {
-            "area": "NG22 0RT",
-            "lat": 53.27162,
-            "lon": -0.89125,
-            "reference": "INCD-17700-n",
+            "area": "WR10 2LQ",
+            "lat": 52.16971,
+            "lon": -2.05513,
+            "reference": "INCD-81882-m",
             "status": "In Progress",
-            "type": "HV DAMAGE"
+            "type": "HV GENERIC"
           },
           {
-            "area": "DN22 0PB",
-            "lat": 53.295095,
-            "lon": -0.861116,
-            "reference": "INCD-17700-n",
+            "area": "WR10 2LB",
+            "lat": 52.147075,
+            "lon": -2.066354,
+            "reference": "INCD-81882-m",
             "status": "In Progress",
-            "type": "HV DAMAGE"
+            "type": "HV GENERIC"
           },
           {
-            "area": "DN22 0RF",
-            "lat": 53.285544,
-            "lon": -0.87775,
-            "reference": "INCD-17700-n",
+            "area": "WR7 4NU",
+            "lat": 52.17563,
+            "lon": -2.064482,
+            "reference": "INCD-81882-m",
             "status": "In Progress",
-            "type": "HV DAMAGE"
+            "type": "HV GENERIC"
           },
           {
-            "area": "DN22 0RE",
-            "lat": 53.285285,
-            "lon": -0.877921,
-            "reference": "INCD-17700-n",
+            "area": "WR10 2LG",
+            "lat": 52.168951,
+            "lon": -2.062834,
+            "reference": "INCD-81882-m",
             "status": "In Progress",
-            "type": "HV DAMAGE"
+            "type": "HV GENERIC"
           },
           {
-            "area": "DN22 0LB",
-            "lat": 53.287751,
-            "lon": -0.85456,
-            "reference": "INCD-17700-n",
+            "area": "WR10 2LS",
+            "lat": 52.169873,
+            "lon": -2.052673,
+            "reference": "INCD-81882-m",
             "status": "In Progress",
-            "type": "HV DAMAGE"
+            "type": "HV GENERIC"
           },
           {
-            "area": "DN22 0QZ",
-            "lat": 53.26994,
-            "lon": -0.876884,
-            "reference": "INCD-17700-n",
+            "area": "WR7 4NZ",
+            "lat": 52.180583,
+            "lon": -2.07964,
+            "reference": "INCD-81882-m",
             "status": "In Progress",
-            "type": "HV DAMAGE"
+            "type": "HV GENERIC"
           },
           {
-            "area": "DN22 0LL",
-            "lat": 53.271496,
-            "lon": -0.854275,
-            "reference": "INCD-17700-n",
+            "area": "WR7 4PD",
+            "lat": 52.186272,
+            "lon": -2.069485,
+            "reference": "INCD-81882-m",
             "status": "In Progress",
-            "type": "HV DAMAGE"
+            "type": "HV GENERIC"
           },
           {
-            "area": "DN22 0LH",
-            "lat": 53.269468,
-            "lon": -0.841599,
-            "reference": "INCD-17700-n",
+            "area": "WR10 2RF",
+            "lat": 52.174722,
+            "lon": -2.044636,
+            "reference": "INCD-81882-m",
             "status": "In Progress",
-            "type": "HV DAMAGE"
-          },
-          {
-            "area": "DN22 0RU",
-            "lat": 53.267194,
-            "lon": -0.867944,
-            "reference": "INCD-17700-n",
-            "status": "In Progress",
-            "type": "HV DAMAGE"
-          },
-          {
-            "area": "NG22 0RN",
-            "lat": 53.264619,
-            "lon": -0.884639,
-            "reference": "INCD-17700-n",
-            "status": "In Progress",
-            "type": "HV DAMAGE"
-          },
-          {
-            "area": "DN22 0EF",
-            "lat": 53.299567,
-            "lon": -0.85498,
-            "reference": "INCD-17700-n",
-            "status": "In Progress",
-            "type": "HV DAMAGE"
-          },
-          {
-            "area": "DN22 0PS",
-            "lat": 53.293745,
-            "lon": -0.935927,
-            "reference": "INCD-17700-n",
-            "status": "In Progress",
-            "type": "HV DAMAGE"
-          },
-          {
-            "area": "DN22 0NA",
-            "lat": 53.276941,
-            "lon": -0.796585,
-            "reference": "INCD-17700-n",
-            "status": "In Progress",
-            "type": "HV DAMAGE"
-          },
-          {
-            "area": "NG22 0RS",
-            "lat": 53.267109,
-            "lon": -0.891382,
-            "reference": "INCD-17700-n",
-            "status": "In Progress",
-            "type": "HV DAMAGE"
+            "type": "HV GENERIC"
           }
         ],
-        "startedAt": "2026-12-10T10:50:00.000Z",
+        "startedAt": "2026-12-25T06:42:00.000Z",
+        "restoreAt": "2026-12-25T12:30:00.000Z",
+        "restoreAtText": "",
+        "updatedAt": null,
+        "officialUrl": "https://powercuts.nationalgrid.co.uk/power-cut-map",
+        "locationQuality": "published_point",
+        "rawRecordCount": 14,
+        "coordinateSpreadKm": 2.489
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "nged:current:incd-81194-p",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.115023,
+          52.49033
+        ]
+      },
+      "properties": {
+        "providerId": "nged",
+        "provider": "National Grid ED",
+        "feedIds": [
+          "live"
+        ],
+        "reference": "INCD-81194-p",
+        "category": "current",
+        "status": "Emergency",
+        "type": "LV UNDERGROUND",
+        "area": "DY5 1JJ, DY5 1JR, DY5 1JW, DY5 1JJ",
+        "areas": [
+          "DY5 1JJ, DY5 1JR, DY5 1JW, DY5 1JJ"
+        ],
+        "postcodes": [
+          "DY5 1JJ",
+          "DY5 1JR",
+          "DY5 1JW"
+        ],
+        "groupedLocations": [
+          {
+            "area": "DY5 1JJ",
+            "lat": 52.491123,
+            "lon": -2.114577,
+            "reference": "INCD-81194-p",
+            "status": "Emergency",
+            "type": "LV UNDERGROUND"
+          },
+          {
+            "area": "DY5 1JR",
+            "lat": 52.490592,
+            "lon": -2.114959,
+            "reference": "INCD-81194-p",
+            "status": "Emergency",
+            "type": "LV UNDERGROUND"
+          }
+        ],
+        "startedAt": "2026-12-21T10:21:00.000Z",
         "restoreAt": null,
         "restoreAtText": "",
         "updatedAt": null,
         "officialUrl": "https://powercuts.nationalgrid.co.uk/power-cut-map",
         "locationQuality": "published_point",
-        "rawRecordCount": 20,
-        "coordinateSpreadKm": 5.098
+        "rawRecordCount": 2,
+        "coordinateSpreadKm": 0.032
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "nged:current:incd-81873-m",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.146968,
+          52.25661
+        ]
+      },
+      "properties": {
+        "providerId": "nged",
+        "provider": "National Grid ED",
+        "feedIds": [
+          "live"
+        ],
+        "reference": "INCD-81873-m",
+        "category": "current",
+        "status": "In Progress",
+        "type": "LV UNDERGROUND",
+        "area": "WR9 7RX, WR9 7RY",
+        "areas": [
+          "WR9 7RX, WR9 7RY"
+        ],
+        "postcodes": [
+          "WR9 7RX",
+          "WR9 7RY"
+        ],
+        "groupedLocations": [
+          {
+            "area": "WR9 7RX",
+            "lat": 52.25586,
+            "lon": -2.146768,
+            "reference": "INCD-81873-m",
+            "status": "In Progress",
+            "type": "LV UNDERGROUND"
+          },
+          {
+            "area": "WR9 7RY",
+            "lat": 52.255301,
+            "lon": -2.147791,
+            "reference": "INCD-81873-m",
+            "status": "In Progress",
+            "type": "LV UNDERGROUND"
+          }
+        ],
+        "startedAt": "2026-12-25T02:44:00.000Z",
+        "restoreAt": null,
+        "restoreAtText": "",
+        "updatedAt": null,
+        "officialUrl": "https://powercuts.nationalgrid.co.uk/power-cut-map",
+        "locationQuality": "published_point",
+        "rawRecordCount": 2,
+        "coordinateSpreadKm": 0.047
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "nged:current:incd-146070-h",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.397,
+          53.0687
+        ]
+      },
+      "properties": {
+        "providerId": "nged",
+        "provider": "National Grid ED",
+        "feedIds": [
+          "live"
+        ],
+        "reference": "INCD-146070-h",
+        "category": "current",
+        "status": "Awaiting",
+        "type": "LV FUSE",
+        "area": "DE55 1AF, DE55 1AG",
+        "areas": [
+          "DE55 1AF, DE55 1AG"
+        ],
+        "postcodes": [
+          "DE55 1AF",
+          "DE55 1AG"
+        ],
+        "groupedLocations": [
+          {
+            "area": "DE55 1AF",
+            "lat": 53.069498,
+            "lon": -1.395428,
+            "reference": "INCD-146070-h",
+            "status": "Awaiting",
+            "type": "LV FUSE"
+          },
+          {
+            "area": "DE55 1AG",
+            "lat": 53.071207,
+            "lon": -1.392076,
+            "reference": "INCD-146070-h",
+            "status": "Awaiting",
+            "type": "LV FUSE"
+          }
+        ],
+        "startedAt": "2026-12-25T08:02:00.000Z",
+        "restoreAt": null,
+        "restoreAtText": "",
+        "updatedAt": null,
+        "officialUrl": "https://powercuts.nationalgrid.co.uk/power-cut-map",
+        "locationQuality": "published_point",
+        "rawRecordCount": 2,
+        "coordinateSpreadKm": 0.147
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "nged:current:incd-146072-h",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.36535,
+          52.72078
+        ]
+      },
+      "properties": {
+        "providerId": "nged",
+        "provider": "National Grid ED",
+        "feedIds": [
+          "live"
+        ],
+        "reference": "INCD-146072-h",
+        "category": "current",
+        "status": "In Progress",
+        "type": "LV UNDERGROUND",
+        "area": "LE67 3SW, LE67 3SU, LE67 3SF, LE67 3JJ, LE67 3SP, LE67 3JA, LE67 4UW, LE67 3RD",
+        "areas": [
+          "LE67 3SW, LE67 3SU, LE67 3SF, LE67 3JJ, LE67 3SP, LE67 3JA, LE67 4UW, LE67 3RD"
+        ],
+        "postcodes": [
+          "LE67 3SW",
+          "LE67 3SU",
+          "LE67 3SF",
+          "LE67 3JJ",
+          "LE67 3SP",
+          "LE67 3JA",
+          "LE67 4UW",
+          "LE67 3RD"
+        ],
+        "groupedLocations": [
+          {
+            "area": "LE67 3SW",
+            "lat": 52.719494,
+            "lon": -1.364738,
+            "reference": "INCD-146072-h",
+            "status": "In Progress",
+            "type": "LV UNDERGROUND"
+          },
+          {
+            "area": "LE67 3SU",
+            "lat": 52.719704,
+            "lon": -1.366971,
+            "reference": "INCD-146072-h",
+            "status": "In Progress",
+            "type": "LV UNDERGROUND"
+          },
+          {
+            "area": "LE67 3SF",
+            "lat": 52.719679,
+            "lon": -1.365772,
+            "reference": "INCD-146072-h",
+            "status": "In Progress",
+            "type": "LV UNDERGROUND"
+          },
+          {
+            "area": "LE67 3JJ",
+            "lat": 52.721002,
+            "lon": -1.36442,
+            "reference": "INCD-146072-h",
+            "status": "In Progress",
+            "type": "LV UNDERGROUND"
+          },
+          {
+            "area": "LE67 3SP",
+            "lat": 52.719918,
+            "lon": -1.36334,
+            "reference": "INCD-146072-h",
+            "status": "In Progress",
+            "type": "LV UNDERGROUND"
+          },
+          {
+            "area": "LE67 3JA",
+            "lat": 52.722629,
+            "lon": -1.366055,
+            "reference": "INCD-146072-h",
+            "status": "In Progress",
+            "type": "LV UNDERGROUND"
+          },
+          {
+            "area": "LE67 3RD",
+            "lat": 52.721218,
+            "lon": -1.369362,
+            "reference": "INCD-146072-h",
+            "status": "In Progress",
+            "type": "LV UNDERGROUND"
+          }
+        ],
+        "startedAt": "2026-12-25T08:44:00.000Z",
+        "restoreAt": null,
+        "restoreAtText": "",
+        "updatedAt": null,
+        "officialUrl": "https://powercuts.nationalgrid.co.uk/power-cut-map",
+        "locationQuality": "published_point",
+        "rawRecordCount": 7,
+        "coordinateSpreadKm": 0.252
       }
     }
   ]

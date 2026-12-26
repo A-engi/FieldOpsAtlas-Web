@@ -1,64 +1,64 @@
 {
   "version": "0.5.0-public-provider-fallbacks",
-  "generatedAt": "2026-12-11T19:59:41.408Z",
+  "generatedAt": "2026-12-26T21:05:14.343Z",
   "providers": {
     "ukpn": {
       "state": "live",
       "stale": false,
-      "generatedAt": "2026-12-11T19:59:41.408Z",
-      "lastGoodAt": "2026-12-11T19:59:41.408Z",
-      "rawRows": 119,
-      "validRows": 119,
-      "uniqueIncidents": 119,
+      "generatedAt": "2026-12-26T21:05:14.343Z",
+      "lastGoodAt": "2026-12-26T21:05:14.343Z",
+      "rawRows": 110,
+      "validRows": 110,
+      "uniqueIncidents": 110,
       "groupedRows": 0,
       "skippedRows": 0,
       "categories": {
-        "current": 21,
-        "planned": 98,
+        "current": 17,
+        "planned": 93,
         "restored": 0
       },
       "feeds": [
         {
           "id": "live",
           "state": "live",
-          "rawRows": 119,
+          "rawRows": 110,
           "authConfigured": false,
           "selectedSource": "https://ukpowernetworks.opendatasoft.com:ukpn-live-faults"
         }
       ],
-      "message": "21 unplanned · 98 planned · 0 restored"
+      "message": "17 unplanned · 93 planned · 0 restored"
     },
     "npg": {
       "state": "live",
       "stale": false,
-      "generatedAt": "2026-12-11T19:59:41.408Z",
-      "lastGoodAt": "2026-12-11T19:59:41.408Z",
-      "rawRows": 368,
-      "validRows": 368,
-      "uniqueIncidents": 41,
-      "groupedRows": 327,
+      "generatedAt": "2026-12-26T21:05:14.343Z",
+      "lastGoodAt": "2026-12-26T21:05:14.343Z",
+      "rawRows": 48,
+      "validRows": 48,
+      "uniqueIncidents": 11,
+      "groupedRows": 37,
       "skippedRows": 0,
       "categories": {
-        "current": 14,
-        "planned": 27,
+        "current": 11,
+        "planned": 0,
         "restored": 0
       },
       "feeds": [
         {
           "id": "live",
           "state": "live",
-          "rawRows": 368,
+          "rawRows": 48,
           "authConfigured": false,
           "selectedSource": "https://northernpowergrid.opendatasoft.com:live-power-cuts-data"
         }
       ],
-      "message": "14 unplanned · 27 planned · 0 restored"
+      "message": "11 unplanned · 0 planned · 0 restored"
     },
     "nged": {
       "state": "live",
       "stale": false,
-      "generatedAt": "2026-12-11T19:59:41.408Z",
-      "lastGoodAt": "2026-12-11T19:59:41.408Z",
+      "generatedAt": "2026-12-26T21:05:14.343Z",
+      "lastGoodAt": "2026-12-26T21:05:14.343Z",
       "rawRows": 10,
       "validRows": 10,
       "uniqueIncidents": 10,
@@ -75,7 +75,7 @@
           "state": "live",
           "rawRows": 10,
           "authConfigured": false,
-          "selectedSource": "https://connecteddata.nationalgrid.co.uk/api/3/action/datastore_search (fallback after HTTP 403 Forbidden [live] {server=cloudflare, content-type=text/html; charset=UTF-8, cf-ray=a6871248fb24c03e-YUL} body=\"<!DOCTYPE html><html lang=\\\"en-US\\\"><head><title>Just a moment...</title><meta http-equiv=\\\"Content-Type\\\" content=\\\"text/html; charset=UTF-8\\\"><meta http-equiv=\\\"X-UA-Compatible\\\" content=\\\"IE=Edge\\\"><meta name=\\\"robots\\\" content=\\\"noindex,nofollow\\\"><meta name=\\\"viewport\\\" content=\\\"width=device-width,initial-scale=1\\\"><meta http-equiv=\\\"content-security-policy\\\" content=\\\"default-src &#39;none&#39;; script-src &#39;nonce-bs8LaI8FilJq47M6u8NCpl&#39; &#39;unsafe-eval&#39; https://challenges.cloudflare.com; script-src-attr &#39;none&#39;; style-src &#39;unsafe-inline&#39;; )"
+          "selectedSource": "https://connecteddata.nationalgrid.co.uk/api/3/action/datastore_search (fallback after HTTP 403 Forbidden [live] {server=cloudflare, content-type=text/html; charset=UTF-8, cf-ray=a7030aee49d436a7-YYZ} body=\"<!DOCTYPE html><html lang=\\\"en-US\\\"><head><title>Just a moment...</title><meta http-equiv=\\\"Content-Type\\\" content=\\\"text/html; charset=UTF-8\\\"><meta http-equiv=\\\"X-UA-Compatible\\\" content=\\\"IE=Edge\\\"><meta name=\\\"robots\\\" content=\\\"noindex,nofollow\\\"><meta name=\\\"viewport\\\" content=\\\"width=device-width,initial-scale=1\\\"><meta http-equiv=\\\"content-security-policy\\\" content=\\\"default-src &#39;none&#39;; script-src &#39;nonce-pvEKXIIE2ppCsJ4yLFzwD8&#39; &#39;unsafe-eval&#39; https://challenges.cloudflare.com; script-src-attr &#39;none&#39;; style-src &#39;unsafe-inline&#39;; )"
         }
       ],
       "message": "10 unplanned · 0 planned · 0 restored"
@@ -83,48 +83,48 @@
     "enwl": {
       "state": "live",
       "stale": false,
-      "generatedAt": "2026-12-11T19:59:41.408Z",
-      "lastGoodAt": "2026-12-11T19:59:41.408Z",
-      "rawRows": 7,
-      "validRows": 7,
-      "uniqueIncidents": 7,
+      "generatedAt": "2026-12-26T21:05:14.343Z",
+      "lastGoodAt": "2026-12-26T21:05:14.343Z",
+      "rawRows": 5,
+      "validRows": 5,
+      "uniqueIncidents": 5,
       "groupedRows": 0,
       "skippedRows": 0,
       "categories": {
-        "current": 7,
-        "planned": 0,
+        "current": 4,
+        "planned": 1,
         "restored": 0
       },
       "feeds": [
         {
           "id": "live",
           "state": "live",
-          "rawRows": 7,
+          "rawRows": 4,
           "authConfigured": false,
           "selectedSource": "https://www.enwl.co.uk/api/power-outages/search"
         },
         {
           "id": "planned",
           "state": "live",
-          "rawRows": 0,
+          "rawRows": 1,
           "authConfigured": false,
           "selectedSource": "https://www.enwl.co.uk/api/power-outages/search"
         }
       ],
-      "message": "7 unplanned · 0 planned · 0 restored"
+      "message": "4 unplanned · 1 planned · 0 restored"
     },
     "ssen": {
       "state": "live",
       "stale": false,
-      "generatedAt": "2026-12-11T19:59:41.408Z",
-      "lastGoodAt": "2026-12-11T19:59:41.408Z",
-      "rawRows": 8,
-      "validRows": 8,
-      "uniqueIncidents": 8,
+      "generatedAt": "2026-12-26T21:05:14.343Z",
+      "lastGoodAt": "2026-12-26T21:05:14.343Z",
+      "rawRows": 23,
+      "validRows": 23,
+      "uniqueIncidents": 23,
       "groupedRows": 0,
       "skippedRows": 0,
       "categories": {
-        "current": 8,
+        "current": 23,
         "planned": 0,
         "restored": 0
       },
@@ -132,64 +132,64 @@
         {
           "id": "live",
           "state": "live",
-          "rawRows": 8,
+          "rawRows": 23,
           "authConfigured": false,
           "selectedSource": "https://external.distribution.prd.ssen.co.uk/opendataportal-prd/v4/api/getallfaults"
         }
       ],
-      "message": "8 unplanned · 0 planned · 0 restored"
+      "message": "23 unplanned · 0 planned · 0 restored"
     },
     "spen": {
       "state": "live",
       "stale": false,
-      "generatedAt": "2026-12-11T19:59:41.408Z",
-      "lastGoodAt": "2026-12-11T19:59:41.408Z",
-      "rawRows": 74,
-      "validRows": 74,
-      "uniqueIncidents": 74,
+      "generatedAt": "2026-12-26T21:05:14.343Z",
+      "lastGoodAt": "2026-12-26T21:05:14.343Z",
+      "rawRows": 33,
+      "validRows": 33,
+      "uniqueIncidents": 33,
+      "groupedRows": 0,
+      "skippedRows": 0,
+      "categories": {
+        "current": 1,
+        "planned": 0,
+        "restored": 32
+      },
+      "feeds": [
+        {
+          "id": "live",
+          "state": "live",
+          "rawRows": 33,
+          "authConfigured": false,
+          "selectedSource": "salesforce-lwr current=1 planned=0 restored=32"
+        }
+      ],
+      "message": "1 unplanned · 0 planned · 32 restored"
+    },
+    "nie": {
+      "state": "live",
+      "stale": false,
+      "generatedAt": "2026-12-26T21:05:14.343Z",
+      "lastGoodAt": "2026-12-26T21:05:14.343Z",
+      "rawRows": 3,
+      "validRows": 3,
+      "uniqueIncidents": 3,
       "groupedRows": 0,
       "skippedRows": 0,
       "categories": {
         "current": 3,
         "planned": 0,
-        "restored": 71
-      },
-      "feeds": [
-        {
-          "id": "live",
-          "state": "live",
-          "rawRows": 74,
-          "authConfigured": false,
-          "selectedSource": "salesforce-lwr current=3 planned=0 restored=71"
-        }
-      ],
-      "message": "3 unplanned · 0 planned · 71 restored"
-    },
-    "nie": {
-      "state": "live",
-      "stale": false,
-      "generatedAt": "2026-12-11T19:59:41.408Z",
-      "lastGoodAt": "2026-12-11T19:59:41.408Z",
-      "rawRows": 8,
-      "validRows": 8,
-      "uniqueIncidents": 8,
-      "groupedRows": 0,
-      "skippedRows": 0,
-      "categories": {
-        "current": 8,
-        "planned": 0,
         "restored": 0
       },
       "feeds": [
         {
           "id": "live",
           "state": "live",
-          "rawRows": 8,
+          "rawRows": 3,
           "authConfigured": false,
           "selectedSource": "https://powercheck.nienetworks.co.uk/NIEPowerCheckerWebAPI/api/faults"
         }
       ],
-      "message": "8 unplanned · 0 planned · 0 restored"
+      "message": "3 unplanned · 0 planned · 0 restored"
     }
   }
 }

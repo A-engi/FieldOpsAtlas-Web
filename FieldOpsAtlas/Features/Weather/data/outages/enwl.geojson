@@ -1,17 +1,17 @@
 {
   "type": "FeatureCollection",
   "provider": "enwl",
-  "generatedAt": "2026-12-11T19:59:41.408Z",
+  "generatedAt": "2026-12-26T21:05:14.343Z",
   "stale": false,
   "features": [
     {
       "type": "Feature",
-      "id": "enwl:current:inc-143024119",
+      "id": "enwl:current:inc-149018346",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -2.948072,
-          54.199338
+          -2.215496,
+          53.537903
         ]
       },
       "properties": {
@@ -20,41 +20,41 @@
         "feedIds": [
           "live"
         ],
-        "reference": "INC 143024119",
+        "reference": "INC 149018346",
         "category": "current",
         "status": "We're on site",
         "type": "CurrentFault",
-        "area": "Lower Allithwaite, South Lakeland",
+        "area": "Higher Blackley, Manchester",
         "areas": [
-          "Lower Allithwaite, South Lakeland"
+          "Higher Blackley, Manchester"
         ],
         "postcodes": [
-          "LA11 6QG",
-          "LA11 6PJ",
-          "LA11 6PH"
+          "M9 6GW",
+          "M9 6XP",
+          "M9 6GP"
         ],
         "groupedLocations": [
           {
-            "area": "LA11 6QG",
-            "lat": 54.19988,
-            "lon": -2.948734,
-            "reference": "INC 143024119",
+            "area": "M9 6GW",
+            "lat": 53.538219,
+            "lon": -2.216407,
+            "reference": "INC 149018346",
             "status": "We're on site",
             "type": "CurrentFault"
           },
           {
-            "area": "LA11 6PJ",
-            "lat": 54.19895,
-            "lon": -2.949234,
-            "reference": "INC 143024119",
+            "area": "M9 6XP",
+            "lat": 53.537295,
+            "lon": -2.215361,
+            "reference": "INC 149018346",
             "status": "We're on site",
             "type": "CurrentFault"
           },
           {
-            "area": "LA11 6PH",
-            "lat": 54.199174,
-            "lon": -2.946985,
-            "reference": "INC 143024119",
+            "area": "M9 6GP",
+            "lat": 53.538149,
+            "lon": -2.215305,
+            "reference": "INC 149018346",
             "status": "We're on site",
             "type": "CurrentFault"
           }
@@ -66,17 +66,17 @@
         "officialUrl": "https://www.enwl.co.uk/power-cuts",
         "locationQuality": "upstream_switch",
         "rawRecordCount": 3,
-        "coordinateSpreadKm": 0.089
+        "coordinateSpreadKm": 0.069
       }
     },
     {
       "type": "Feature",
-      "id": "enwl:current:inc-143024023",
+      "id": "enwl:current:inc-149018255",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -2.733287,
-          53.760845
+          -2.375346,
+          53.56273
         ]
       },
       "properties": {
@@ -85,69 +85,206 @@
         "feedIds": [
           "live"
         ],
-        "reference": "INC 143024023",
+        "reference": "INC 149018255",
         "category": "current",
-        "status": "Team on their way",
+        "status": "We're on site",
         "type": "CurrentFault",
-        "area": "City Centre, Preston",
+        "area": "Little Lever And Darcy Lever, Bolton",
         "areas": [
-          "City Centre, Preston"
+          "Little Lever And Darcy Lever, Bolton"
         ],
         "postcodes": [
-          "PR1 8BH",
-          "PR1 8HJ",
-          "PR1 2NJ",
-          "PR1 8BN",
-          "PR4 2UJ",
-          "PR1 8AP"
+          "BL3 1LH",
+          "BL3 1BE",
+          "BL3 1BH",
+          "BL3 1HH",
+          "BL3 1BZ",
+          "BL3 1BL",
+          "BL3 1BG",
+          "BL3 1BN",
+          "BL3 1BJ",
+          "BL3 1BX",
+          "BL3 1BY"
         ],
         "groupedLocations": [
           {
-            "area": "PR1 8BH",
-            "lat": 53.757461,
-            "lon": -2.704525,
-            "reference": "INC 143024023",
-            "status": "Team on their way",
+            "area": "BL3 1LH",
+            "lat": 53.563946,
+            "lon": -2.374916,
+            "reference": "INC 149018255",
+            "status": "We're on site",
             "type": "CurrentFault"
           },
           {
-            "area": "PR1 8HJ",
-            "lat": 53.756782,
-            "lon": -2.705424,
-            "reference": "INC 143024023",
-            "status": "Team on their way",
+            "area": "BL3 1BE",
+            "lat": 53.562869,
+            "lon": -2.374453,
+            "reference": "INC 149018255",
+            "status": "We're on site",
             "type": "CurrentFault"
           },
           {
-            "area": "PR1 2NJ",
-            "lat": 53.757721,
-            "lon": -2.704666,
-            "reference": "INC 143024023",
-            "status": "Team on their way",
+            "area": "BL3 1BH",
+            "lat": 53.564028,
+            "lon": -2.374569,
+            "reference": "INC 149018255",
+            "status": "We're on site",
             "type": "CurrentFault"
           },
           {
-            "area": "PR1 8BN",
-            "lat": 53.756992,
-            "lon": -2.706352,
-            "reference": "INC 143024023",
-            "status": "Team on their way",
+            "area": "BL3 1HH",
+            "lat": 53.562266,
+            "lon": -2.371957,
+            "reference": "INC 149018255",
+            "status": "We're on site",
             "type": "CurrentFault"
           },
           {
-            "area": "PR4 2UJ",
-            "lat": 53.780568,
-            "lon": -2.872651,
-            "reference": "INC 143024023",
-            "status": "Team on their way",
+            "area": "BL3 1BZ",
+            "lat": 53.56346,
+            "lon": -2.375289,
+            "reference": "INC 149018255",
+            "status": "We're on site",
             "type": "CurrentFault"
           },
           {
-            "area": "PR1 8AP",
-            "lat": 53.755846,
-            "lon": -2.707198,
-            "reference": "INC 143024023",
-            "status": "Team on their way",
+            "area": "BL3 1BL",
+            "lat": 53.562658,
+            "lon": -2.375916,
+            "reference": "INC 149018255",
+            "status": "We're on site",
+            "type": "CurrentFault"
+          },
+          {
+            "area": "BL3 1BG",
+            "lat": 53.562155,
+            "lon": -2.375715,
+            "reference": "INC 149018255",
+            "status": "We're on site",
+            "type": "CurrentFault"
+          },
+          {
+            "area": "BL3 1BN",
+            "lat": 53.562517,
+            "lon": -2.377802,
+            "reference": "INC 149018255",
+            "status": "We're on site",
+            "type": "CurrentFault"
+          },
+          {
+            "area": "BL3 1BJ",
+            "lat": 53.562107,
+            "lon": -2.376832,
+            "reference": "INC 149018255",
+            "status": "We're on site",
+            "type": "CurrentFault"
+          },
+          {
+            "area": "BL3 1BX",
+            "lat": 53.562593,
+            "lon": -2.376549,
+            "reference": "INC 149018255",
+            "status": "We're on site",
+            "type": "CurrentFault"
+          },
+          {
+            "area": "BL3 1BY",
+            "lat": 53.562695,
+            "lon": -2.375433,
+            "reference": "INC 149018255",
+            "status": "We're on site",
+            "type": "CurrentFault"
+          }
+        ],
+        "startedAt": null,
+        "restoreAt": null,
+        "restoreAtText": "We didn't know before your electricity went off that this was going to happen but now we know, rest assured we will get your power back on safely and as quickly as possible.",
+        "updatedAt": null,
+        "officialUrl": "https://www.enwl.co.uk/power-cuts",
+        "locationQuality": "upstream_switch",
+        "rawRecordCount": 11,
+        "coordinateSpreadKm": 0.237
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "enwl:current:inc-149018357",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.7074,
+          53.512155
+        ]
+      },
+      "properties": {
+        "providerId": "enwl",
+        "provider": "Electricity North West",
+        "feedIds": [
+          "live"
+        ],
+        "reference": "INC 149018357",
+        "category": "current",
+        "status": "We're on site",
+        "type": "CurrentFault",
+        "area": "Orrell, Wigan",
+        "areas": [
+          "Orrell, Wigan"
+        ],
+        "postcodes": [
+          "WN5 7HZ",
+          "WN5 7JQ",
+          "WN5 7JG",
+          "WN5 7JE",
+          "WN5 7JD",
+          "WN5 7JF"
+        ],
+        "groupedLocations": [
+          {
+            "area": "WN5 7HZ",
+            "lat": 53.512566,
+            "lon": -2.706943,
+            "reference": "INC 149018357",
+            "status": "We're on site",
+            "type": "CurrentFault"
+          },
+          {
+            "area": "WN5 7JQ",
+            "lat": 53.512075,
+            "lon": -2.708036,
+            "reference": "INC 149018357",
+            "status": "We're on site",
+            "type": "CurrentFault"
+          },
+          {
+            "area": "WN5 7JG",
+            "lat": 53.511518,
+            "lon": -2.707921,
+            "reference": "INC 149018357",
+            "status": "We're on site",
+            "type": "CurrentFault"
+          },
+          {
+            "area": "WN5 7JE",
+            "lat": 53.513047,
+            "lon": -2.707765,
+            "reference": "INC 149018357",
+            "status": "We're on site",
+            "type": "CurrentFault"
+          },
+          {
+            "area": "WN5 7JD",
+            "lat": 53.511842,
+            "lon": -2.706252,
+            "reference": "INC 149018357",
+            "status": "We're on site",
+            "type": "CurrentFault"
+          },
+          {
+            "area": "WN5 7JF",
+            "lat": 53.512189,
+            "lon": -2.706922,
+            "reference": "INC 149018357",
+            "status": "We're on site",
             "type": "CurrentFault"
           }
         ],
@@ -158,17 +295,17 @@
         "officialUrl": "https://www.enwl.co.uk/power-cuts",
         "locationQuality": "upstream_switch",
         "rawRecordCount": 6,
-        "coordinateSpreadKm": 9.405
+        "coordinateSpreadKm": 0.098
       }
     },
     {
       "type": "Feature",
-      "id": "enwl:current:inc-143024013",
+      "id": "enwl:current:inc-149018337",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -2.21976,
-          53.393066
+          -2.154323,
+          53.630489
         ]
       },
       "properties": {
@@ -177,105 +314,32 @@
         "feedIds": [
           "live"
         ],
-        "reference": "INC 143024013",
+        "reference": "INC 149018337",
         "category": "current",
         "status": "We're on site",
         "type": "CurrentFault",
-        "area": "Cheadle And Gatley, Stockport",
+        "area": "Healey, Rochdale",
         "areas": [
-          "Cheadle And Gatley, Stockport"
+          "Healey, Rochdale"
         ],
         "postcodes": [
-          "SK8 1PY",
-          "SK8 1QD",
-          "SK8 1QB",
-          "SK8 1LY",
-          "SK8 1NB",
-          "SK8 1NE",
-          "SK8 1PS",
-          "SK8 1LZ",
-          "SK8 1QX",
-          "SK8 1NZ",
-          "SK8 1PX"
+          "OL12 0BY",
+          "OL12 0BZ"
         ],
         "groupedLocations": [
           {
-            "area": "SK8 1PY",
-            "lat": 53.393401,
-            "lon": -2.219026,
-            "reference": "INC 143024013",
+            "area": "OL12 0BY",
+            "lat": 53.631099,
+            "lon": -2.155579,
+            "reference": "INC 149018337",
             "status": "We're on site",
             "type": "CurrentFault"
           },
           {
-            "area": "SK8 1QD",
-            "lat": 53.393074,
-            "lon": -2.220588,
-            "reference": "INC 143024013",
-            "status": "We're on site",
-            "type": "CurrentFault"
-          },
-          {
-            "area": "SK8 1QB",
-            "lat": 53.393417,
-            "lon": -2.220244,
-            "reference": "INC 143024013",
-            "status": "We're on site",
-            "type": "CurrentFault"
-          },
-          {
-            "area": "SK8 1LY",
-            "lat": 53.393041,
-            "lon": -2.219159,
-            "reference": "INC 143024013",
-            "status": "We're on site",
-            "type": "CurrentFault"
-          },
-          {
-            "area": "SK8 1NB",
-            "lat": 53.39192,
-            "lon": -2.217906,
-            "reference": "INC 143024013",
-            "status": "We're on site",
-            "type": "CurrentFault"
-          },
-          {
-            "area": "SK8 1NE",
-            "lat": 53.391778,
-            "lon": -2.216837,
-            "reference": "INC 143024013",
-            "status": "We're on site",
-            "type": "CurrentFault"
-          },
-          {
-            "area": "SK8 1PS",
-            "lat": 53.394129,
-            "lon": -2.218789,
-            "reference": "INC 143024013",
-            "status": "We're on site",
-            "type": "CurrentFault"
-          },
-          {
-            "area": "SK8 1QX",
-            "lat": 53.393757,
-            "lon": -2.221118,
-            "reference": "INC 143024013",
-            "status": "We're on site",
-            "type": "CurrentFault"
-          },
-          {
-            "area": "SK8 1NZ",
-            "lat": 53.393249,
-            "lon": -2.218649,
-            "reference": "INC 143024013",
-            "status": "We're on site",
-            "type": "CurrentFault"
-          },
-          {
-            "area": "SK8 1PX",
-            "lat": 53.393951,
-            "lon": -2.217796,
-            "reference": "INC 143024013",
+            "area": "OL12 0BZ",
+            "lat": 53.629925,
+            "lon": -2.153594,
+            "reference": "INC 149018337",
             "status": "We're on site",
             "type": "CurrentFault"
           }
@@ -286,512 +350,64 @@
         "updatedAt": null,
         "officialUrl": "https://www.enwl.co.uk/power-cuts",
         "locationQuality": "upstream_switch",
-        "rawRecordCount": 10,
-        "coordinateSpreadKm": 0.212
+        "rawRecordCount": 2,
+        "coordinateSpreadKm": 0.092
       }
     },
     {
       "type": "Feature",
-      "id": "enwl:current:inc-143024029",
+      "id": "enwl:planned:wr-270000335",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.225512,
-          54.149408
+          -2.419034,
+          53.584502
         ]
       },
       "properties": {
         "providerId": "enwl",
         "provider": "Electricity North West",
         "feedIds": [
-          "live"
+          "planned"
         ],
-        "reference": "INC 143024029",
-        "category": "current",
-        "status": "Preparing to send team",
-        "type": "CurrentFault",
-        "area": "Ormsgill, Barrow-In-Furness",
+        "reference": "WR 270000335",
+        "category": "planned",
+        "status": "Under review",
+        "type": "FuturePlannedWorks",
+        "area": "Crompton, Bolton",
         "areas": [
-          "Ormsgill, Barrow-In-Furness"
+          "Crompton, Bolton"
         ],
         "postcodes": [
-          "LA14 4RB",
-          "LA14 4RD",
-          "LA14 4RF",
-          "LA14 4HB",
-          "LA14 4QP",
-          "LA14 4QR",
-          "LA14 4DX"
+          "BL2 2AH",
+          "BL1 2TT"
         ],
         "groupedLocations": [
           {
-            "area": "LA14 4RB",
-            "lat": 54.15124,
-            "lon": -3.225953,
-            "reference": "INC 143024029",
-            "status": "Preparing to send team",
-            "type": "CurrentFault"
+            "area": "BL2 2AH",
+            "lat": 53.584341,
+            "lon": -2.418222,
+            "reference": "WR 270000335",
+            "status": "Under review",
+            "type": "FuturePlannedWorks"
           },
           {
-            "area": "LA14 4RD",
-            "lat": 54.152376,
-            "lon": -3.222036,
-            "reference": "INC 143024029",
-            "status": "Preparing to send team",
-            "type": "CurrentFault"
-          },
-          {
-            "area": "LA14 4RF",
-            "lat": 54.149906,
-            "lon": -3.224536,
-            "reference": "INC 143024029",
-            "status": "Preparing to send team",
-            "type": "CurrentFault"
-          },
-          {
-            "area": "LA14 4QP",
-            "lat": 54.155784,
-            "lon": -3.212107,
-            "reference": "INC 143024029",
-            "status": "Preparing to send team",
-            "type": "CurrentFault"
-          },
-          {
-            "area": "LA14 4QR",
-            "lat": 54.15109,
-            "lon": -3.223867,
-            "reference": "INC 143024029",
-            "status": "Preparing to send team",
-            "type": "CurrentFault"
-          },
-          {
-            "area": "LA14 4DX",
-            "lat": 54.140389,
-            "lon": -3.228832,
-            "reference": "INC 143024029",
-            "status": "Preparing to send team",
-            "type": "CurrentFault"
+            "area": "BL1 2TT",
+            "lat": 53.585353,
+            "lon": -2.419319,
+            "reference": "WR 270000335",
+            "status": "Under review",
+            "type": "FuturePlannedWorks"
           }
         ],
         "startedAt": null,
         "restoreAt": null,
-        "restoreAtText": "We didn't know before your electricity went off that this was going to happen but now we know, rest assured we will get your power back on safely and as quickly as possible.",
+        "restoreAtText": "We appreciate your patience while our engineers carry out a planned power cut in your area, this is to improve the reliability of your electricity supply and so our engineers can safely work on the cables that provide...",
         "updatedAt": null,
         "officialUrl": "https://www.enwl.co.uk/power-cuts",
         "locationQuality": "upstream_switch",
-        "rawRecordCount": 6,
-        "coordinateSpreadKm": 1.15
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "enwl:current:inc-149014695",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.466416,
-          53.700227
-        ]
-      },
-      "properties": {
-        "providerId": "enwl",
-        "provider": "Electricity North West",
-        "feedIds": [
-          "live"
-        ],
-        "reference": "INC 149014695",
-        "category": "current",
-        "status": "Team on their way",
-        "type": "CurrentFault",
-        "area": "Darwen, Blackburn With Darwen",
-        "areas": [
-          "Darwen, Blackburn With Darwen"
-        ],
-        "postcodes": [
-          "BB3 0EG",
-          "BB3 3TW",
-          "BB3 3UJ",
-          "BB3 3UD",
-          "BB3 3TZ",
-          "BB3 3UH",
-          "BB3 3UG",
-          "BB3 3UF",
-          "BB3 3UA",
-          "BB3 3UE",
-          "BB3 3TY",
-          "BB3 3TU",
-          "BB3 3TX",
-          "BB3 3UB",
-          "BB3 3TS",
-          "BB3 3TT",
-          "BB3 3TR",
-          "BB3 0EH",
-          "BB3 0EQ",
-          "BB3 0EE",
-          "BB3 0EF"
-        ],
-        "groupedLocations": [
-          {
-            "area": "BB3 0EG",
-            "lat": 53.704757,
-            "lon": -2.464572,
-            "reference": "INC 149014695",
-            "status": "Team on their way",
-            "type": "CurrentFault"
-          },
-          {
-            "area": "BB3 3TZ",
-            "lat": 53.705718,
-            "lon": -2.462447,
-            "reference": "INC 149014695",
-            "status": "Team on their way",
-            "type": "CurrentFault"
-          },
-          {
-            "area": "BB3 3UH",
-            "lat": 53.705243,
-            "lon": -2.461911,
-            "reference": "INC 149014695",
-            "status": "Team on their way",
-            "type": "CurrentFault"
-          },
-          {
-            "area": "BB3 3UF",
-            "lat": 53.703906,
-            "lon": -2.45914,
-            "reference": "INC 149014695",
-            "status": "Team on their way",
-            "type": "CurrentFault"
-          },
-          {
-            "area": "BB3 3UA",
-            "lat": 53.705077,
-            "lon": -2.463136,
-            "reference": "INC 149014695",
-            "status": "Team on their way",
-            "type": "CurrentFault"
-          },
-          {
-            "area": "BB3 3UE",
-            "lat": 53.706432,
-            "lon": -2.456698,
-            "reference": "INC 149014695",
-            "status": "Team on their way",
-            "type": "CurrentFault"
-          },
-          {
-            "area": "BB3 3TY",
-            "lat": 53.706439,
-            "lon": -2.457077,
-            "reference": "INC 149014695",
-            "status": "Team on their way",
-            "type": "CurrentFault"
-          },
-          {
-            "area": "BB3 3TX",
-            "lat": 53.705833,
-            "lon": -2.455889,
-            "reference": "INC 149014695",
-            "status": "Team on their way",
-            "type": "CurrentFault"
-          },
-          {
-            "area": "BB3 0EH",
-            "lat": 53.705463,
-            "lon": -2.467746,
-            "reference": "INC 149014695",
-            "status": "Team on their way",
-            "type": "CurrentFault"
-          },
-          {
-            "area": "BB3 0EQ",
-            "lat": 53.706316,
-            "lon": -2.463529,
-            "reference": "INC 149014695",
-            "status": "Team on their way",
-            "type": "CurrentFault"
-          },
-          {
-            "area": "BB3 0EE",
-            "lat": 53.703724,
-            "lon": -2.464288,
-            "reference": "INC 149014695",
-            "status": "Team on their way",
-            "type": "CurrentFault"
-          },
-          {
-            "area": "BB3 0EF",
-            "lat": 53.703996,
-            "lon": -2.463746,
-            "reference": "INC 149014695",
-            "status": "Team on their way",
-            "type": "CurrentFault"
-          }
-        ],
-        "startedAt": null,
-        "restoreAt": null,
-        "restoreAtText": "We didn't know before your electricity went off that this was going to happen but now we know, rest assured we will get your power back on safely and as quickly as possible.",
-        "updatedAt": null,
-        "officialUrl": "https://www.enwl.co.uk/power-cuts",
-        "locationQuality": "upstream_switch",
-        "rawRecordCount": 12,
-        "coordinateSpreadKm": 0.4
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "enwl:current:inc-143023676",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.245213,
-          53.775991
-        ]
-      },
-      "properties": {
-        "providerId": "enwl",
-        "provider": "Electricity North West",
-        "feedIds": [
-          "live"
-        ],
-        "reference": "INC 143023676",
-        "category": "current",
-        "status": "We're on site",
-        "type": "CurrentFault",
-        "area": "Rosehill With Burnley Wood, Burnley",
-        "areas": [
-          "Rosehill With Burnley Wood, Burnley"
-        ],
-        "postcodes": [
-          "BB11 2QT",
-          "BB11 2QS",
-          "BB11 2QX",
-          "BB11 2QU",
-          "BB11 2RE",
-          "BB11 2QY",
-          "BB11 2PB"
-        ],
-        "groupedLocations": [
-          {
-            "area": "BB11 2QT",
-            "lat": 53.774541,
-            "lon": -2.245498,
-            "reference": "INC 143023676",
-            "status": "We're on site",
-            "type": "CurrentFault"
-          },
-          {
-            "area": "BB11 2QS",
-            "lat": 53.774954,
-            "lon": -2.2455,
-            "reference": "INC 143023676",
-            "status": "We're on site",
-            "type": "CurrentFault"
-          },
-          {
-            "area": "BB11 2QX",
-            "lat": 53.776365,
-            "lon": -2.245964,
-            "reference": "INC 143023676",
-            "status": "We're on site",
-            "type": "CurrentFault"
-          },
-          {
-            "area": "BB11 2QU",
-            "lat": 53.775299,
-            "lon": -2.243924,
-            "reference": "INC 143023676",
-            "status": "We're on site",
-            "type": "CurrentFault"
-          },
-          {
-            "area": "BB11 2RE",
-            "lat": 53.776623,
-            "lon": -2.242703,
-            "reference": "INC 143023676",
-            "status": "We're on site",
-            "type": "CurrentFault"
-          },
-          {
-            "area": "BB11 2QY",
-            "lat": 53.776458,
-            "lon": -2.244204,
-            "reference": "INC 143023676",
-            "status": "We're on site",
-            "type": "CurrentFault"
-          },
-          {
-            "area": "BB11 2PB",
-            "lat": 53.77612,
-            "lon": -2.246888,
-            "reference": "INC 143023676",
-            "status": "We're on site",
-            "type": "CurrentFault"
-          }
-        ],
-        "startedAt": null,
-        "restoreAt": null,
-        "restoreAtText": "We didn't know before your electricity went off that this was going to happen but now we know, rest assured we will get your power back on safely and as quickly as possible.",
-        "updatedAt": null,
-        "officialUrl": "https://www.enwl.co.uk/power-cuts",
-        "locationQuality": "upstream_switch",
-        "rawRecordCount": 7,
-        "coordinateSpreadKm": 0.176
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "enwl:current:inc-143024083",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -2.919637,
-          54.186246
-        ]
-      },
-      "properties": {
-        "providerId": "enwl",
-        "provider": "Electricity North West",
-        "feedIds": [
-          "live"
-        ],
-        "reference": "INC 143024083",
-        "category": "current",
-        "status": "Preparing to send team",
-        "type": "CurrentFault",
-        "area": "Grange-Over-Sands, South Lakeland",
-        "areas": [
-          "Grange-Over-Sands, South Lakeland"
-        ],
-        "postcodes": [
-          "LA11 7DU",
-          "LA11 7DP",
-          "LA11 7DY",
-          "LA11 7DZ",
-          "LA11 7EA",
-          "LA11 7ED",
-          "LA11 7EF",
-          "LA11 7EB",
-          "LA11 7DX",
-          "LA11 7EE",
-          "LA11 7AB",
-          "LA11 7EG",
-          "LA11 7DJ"
-        ],
-        "groupedLocations": [
-          {
-            "area": "LA11 7DU",
-            "lat": 54.187706,
-            "lon": -2.919184,
-            "reference": "INC 143024083",
-            "status": "Preparing to send team",
-            "type": "CurrentFault"
-          },
-          {
-            "area": "LA11 7DP",
-            "lat": 54.18721,
-            "lon": -2.916997,
-            "reference": "INC 143024083",
-            "status": "Preparing to send team",
-            "type": "CurrentFault"
-          },
-          {
-            "area": "LA11 7DY",
-            "lat": 54.18662,
-            "lon": -2.920141,
-            "reference": "INC 143024083",
-            "status": "Preparing to send team",
-            "type": "CurrentFault"
-          },
-          {
-            "area": "LA11 7DZ",
-            "lat": 54.187123,
-            "lon": -2.921302,
-            "reference": "INC 143024083",
-            "status": "Preparing to send team",
-            "type": "CurrentFault"
-          },
-          {
-            "area": "LA11 7EA",
-            "lat": 54.186868,
-            "lon": -2.92174,
-            "reference": "INC 143024083",
-            "status": "Preparing to send team",
-            "type": "CurrentFault"
-          },
-          {
-            "area": "LA11 7ED",
-            "lat": 54.185555,
-            "lon": -2.920746,
-            "reference": "INC 143024083",
-            "status": "Preparing to send team",
-            "type": "CurrentFault"
-          },
-          {
-            "area": "LA11 7EF",
-            "lat": 54.185179,
-            "lon": -2.919312,
-            "reference": "INC 143024083",
-            "status": "Preparing to send team",
-            "type": "CurrentFault"
-          },
-          {
-            "area": "LA11 7EB",
-            "lat": 54.185812,
-            "lon": -2.921242,
-            "reference": "INC 143024083",
-            "status": "Preparing to send team",
-            "type": "CurrentFault"
-          },
-          {
-            "area": "LA11 7DX",
-            "lat": 54.186904,
-            "lon": -2.918186,
-            "reference": "INC 143024083",
-            "status": "Preparing to send team",
-            "type": "CurrentFault"
-          },
-          {
-            "area": "LA11 7EE",
-            "lat": 54.186502,
-            "lon": -2.919142,
-            "reference": "INC 143024083",
-            "status": "Preparing to send team",
-            "type": "CurrentFault"
-          },
-          {
-            "area": "LA11 7AB",
-            "lat": 54.183671,
-            "lon": -2.919034,
-            "reference": "INC 143024083",
-            "status": "Preparing to send team",
-            "type": "CurrentFault"
-          },
-          {
-            "area": "LA11 7EG",
-            "lat": 54.184844,
-            "lon": -2.922002,
-            "reference": "INC 143024083",
-            "status": "Preparing to send team",
-            "type": "CurrentFault"
-          },
-          {
-            "area": "LA11 7DJ",
-            "lat": 54.187966,
-            "lon": -2.915665,
-            "reference": "INC 143024083",
-            "status": "Preparing to send team",
-            "type": "CurrentFault"
-          }
-        ],
-        "startedAt": null,
-        "restoreAt": null,
-        "restoreAtText": "We didn't know before your electricity went off that this was going to happen but now we know, rest assured we will get your power back on safely and as quickly as possible.",
-        "updatedAt": null,
-        "officialUrl": "https://www.enwl.co.uk/power-cuts",
-        "locationQuality": "upstream_switch",
-        "rawRecordCount": 13,
-        "coordinateSpreadKm": 0.315
+        "rawRecordCount": 2,
+        "coordinateSpreadKm": 0.067
       }
     }
   ]

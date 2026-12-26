@@ -1,17 +1,17 @@
 {
   "type": "FeatureCollection",
   "provider": "ssen",
-  "generatedAt": "2026-12-11T19:59:41.408Z",
+  "generatedAt": "2026-12-26T21:05:14.343Z",
   "stale": false,
   "features": [
     {
       "type": "Feature",
-      "id": "ssen:current:up4526",
+      "id": "ssen:current:ur3485",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.6825043000000001,
-          51.0189149
+          -0.7818518,
+          51.5678978
         ]
       },
       "properties": {
@@ -20,7 +20,7 @@
         "feedIds": [
           "live"
         ],
-        "reference": "UP4526",
+        "reference": "UR3485",
         "category": "current",
         "status": "current",
         "type": "LV",
@@ -29,14 +29,252 @@
           "Published incident location"
         ],
         "postcodes": [
-          "GU28 9DT"
+          "SL7 2AE",
+          "SL7 2AJ",
+          "SL7 2AL",
+          "SL7 2AN",
+          "SL7 2AQ",
+          "SL7 2AZ",
+          "SL7 2BE",
+          "SL7 2BH",
+          "SL7 2BJ"
         ],
         "groupedLocations": [
           {
-            "area": "GU28 9DT",
-            "lat": 51.018909,
-            "lon": -0.682484,
-            "reference": "UP4526",
+            "area": "SL7 2AE",
+            "lat": 51.567742,
+            "lon": -0.776946,
+            "reference": "UR3485",
+            "status": "current",
+            "type": "LV"
+          },
+          {
+            "area": "SL7 2AJ",
+            "lat": 51.567921,
+            "lon": -0.78114,
+            "reference": "UR3485",
+            "status": "current",
+            "type": "LV"
+          },
+          {
+            "area": "SL7 2AL",
+            "lat": 51.567901,
+            "lon": -0.781833,
+            "reference": "UR3485",
+            "status": "current",
+            "type": "LV"
+          },
+          {
+            "area": "SL7 2AN",
+            "lat": 51.567815,
+            "lon": -0.783105,
+            "reference": "UR3485",
+            "status": "current",
+            "type": "LV"
+          },
+          {
+            "area": "SL7 2AQ",
+            "lat": 51.568215,
+            "lon": -0.779213,
+            "reference": "UR3485",
+            "status": "current",
+            "type": "LV"
+          },
+          {
+            "area": "SL7 2AZ",
+            "lat": 51.565835,
+            "lon": -0.787313,
+            "reference": "UR3485",
+            "status": "current",
+            "type": "LV"
+          },
+          {
+            "area": "SL7 2BE",
+            "lat": 51.566391,
+            "lon": -0.784514,
+            "reference": "UR3485",
+            "status": "current",
+            "type": "LV"
+          },
+          {
+            "area": "SL7 2BH",
+            "lat": 51.568791,
+            "lon": -0.780064,
+            "reference": "UR3485",
+            "status": "current",
+            "type": "LV"
+          },
+          {
+            "area": "SL7 2BJ",
+            "lat": 51.569385,
+            "lon": -0.778417,
+            "reference": "UR3485",
+            "status": "current",
+            "type": "LV"
+          }
+        ],
+        "startedAt": null,
+        "restoreAt": null,
+        "restoreAtText": "",
+        "updatedAt": null,
+        "officialUrl": "https://powertrack.ssen.co.uk/powertrack",
+        "locationQuality": "published_point",
+        "rawRecordCount": 9,
+        "coordinateSpreadKm": 0.463
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ssen:current:ur3488",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.7800821,
+          51.5687876
+        ]
+      },
+      "properties": {
+        "providerId": "ssen",
+        "provider": "SSEN Distribution",
+        "feedIds": [
+          "live"
+        ],
+        "reference": "UR3488",
+        "category": "current",
+        "status": "current",
+        "type": "LV",
+        "area": "Published incident location",
+        "areas": [
+          "Published incident location"
+        ],
+        "postcodes": [
+          "SL7 2AE",
+          "SL7 2AJ",
+          "SL7 2AL",
+          "SL7 2AN",
+          "SL7 2AQ",
+          "SL7 2AZ",
+          "SL7 2BE",
+          "SL7 2BH",
+          "SL7 2BJ"
+        ],
+        "groupedLocations": [
+          {
+            "area": "SL7 2AE",
+            "lat": 51.567742,
+            "lon": -0.776946,
+            "reference": "UR3488",
+            "status": "current",
+            "type": "LV"
+          },
+          {
+            "area": "SL7 2AJ",
+            "lat": 51.567921,
+            "lon": -0.78114,
+            "reference": "UR3488",
+            "status": "current",
+            "type": "LV"
+          },
+          {
+            "area": "SL7 2AL",
+            "lat": 51.567901,
+            "lon": -0.781833,
+            "reference": "UR3488",
+            "status": "current",
+            "type": "LV"
+          },
+          {
+            "area": "SL7 2AN",
+            "lat": 51.567815,
+            "lon": -0.783105,
+            "reference": "UR3488",
+            "status": "current",
+            "type": "LV"
+          },
+          {
+            "area": "SL7 2AQ",
+            "lat": 51.568215,
+            "lon": -0.779213,
+            "reference": "UR3488",
+            "status": "current",
+            "type": "LV"
+          },
+          {
+            "area": "SL7 2AZ",
+            "lat": 51.565835,
+            "lon": -0.787313,
+            "reference": "UR3488",
+            "status": "current",
+            "type": "LV"
+          },
+          {
+            "area": "SL7 2BE",
+            "lat": 51.566391,
+            "lon": -0.784514,
+            "reference": "UR3488",
+            "status": "current",
+            "type": "LV"
+          },
+          {
+            "area": "SL7 2BH",
+            "lat": 51.568791,
+            "lon": -0.780064,
+            "reference": "UR3488",
+            "status": "current",
+            "type": "LV"
+          },
+          {
+            "area": "SL7 2BJ",
+            "lat": 51.569385,
+            "lon": -0.778417,
+            "reference": "UR3488",
+            "status": "current",
+            "type": "LV"
+          }
+        ],
+        "startedAt": null,
+        "restoreAt": null,
+        "restoreAtText": "",
+        "updatedAt": null,
+        "officialUrl": "https://powertrack.ssen.co.uk/powertrack",
+        "locationQuality": "published_point",
+        "rawRecordCount": 9,
+        "coordinateSpreadKm": 0.463
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ssen:current:ur3470",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.0490719,
+          51.453879
+        ]
+      },
+      "properties": {
+        "providerId": "ssen",
+        "provider": "SSEN Distribution",
+        "feedIds": [
+          "live"
+        ],
+        "reference": "UR3470",
+        "category": "current",
+        "status": "current",
+        "type": "LV",
+        "area": "Published incident location",
+        "areas": [
+          "Published incident location"
+        ],
+        "postcodes": [
+          "RG31 5HB"
+        ],
+        "groupedLocations": [
+          {
+            "area": "RG31 5HB",
+            "lat": 51.45388,
+            "lon": -1.049052,
+            "reference": "UR3470",
             "status": "current",
             "type": "LV"
           }
@@ -53,12 +291,12 @@
     },
     {
       "type": "Feature",
-      "id": "ssen:current:up4511",
+      "id": "ssen:current:ur3462",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.4915063,
-          51.5391224
+          -1.1497913,
+          50.8059249
         ]
       },
       "properties": {
@@ -67,7 +305,144 @@
         "feedIds": [
           "live"
         ],
-        "reference": "UP4511",
+        "reference": "UR3462",
+        "category": "current",
+        "status": "current",
+        "type": "HV",
+        "area": "Published incident location",
+        "areas": [
+          "Published incident location"
+        ],
+        "postcodes": [
+          "PO12 4PN",
+          "PO12 4PP",
+          "PO12 4PR",
+          "PO12 4RL",
+          "PO12 4SL",
+          "PO12 4SP",
+          "PO12 4SR",
+          "PO12 4SS",
+          "PO12 4ST",
+          "PO12 4SU",
+          "PO12 4SW"
+        ],
+        "groupedLocations": [
+          {
+            "area": "PO12 4PN",
+            "lat": 50.807945,
+            "lon": -1.149586,
+            "reference": "UR3462",
+            "status": "current",
+            "type": "HV"
+          },
+          {
+            "area": "PO12 4PP",
+            "lat": 50.807202,
+            "lon": -1.148734,
+            "reference": "UR3462",
+            "status": "current",
+            "type": "HV"
+          },
+          {
+            "area": "PO12 4PR",
+            "lat": 50.807221,
+            "lon": -1.147655,
+            "reference": "UR3462",
+            "status": "current",
+            "type": "HV"
+          },
+          {
+            "area": "PO12 4RL",
+            "lat": 50.800015,
+            "lon": -1.13991,
+            "reference": "UR3462",
+            "status": "current",
+            "type": "HV"
+          },
+          {
+            "area": "PO12 4SL",
+            "lat": 50.805811,
+            "lon": -1.146701,
+            "reference": "UR3462",
+            "status": "current",
+            "type": "HV"
+          },
+          {
+            "area": "PO12 4SP",
+            "lat": 50.806342,
+            "lon": -1.148026,
+            "reference": "UR3462",
+            "status": "current",
+            "type": "HV"
+          },
+          {
+            "area": "PO12 4SR",
+            "lat": 50.806672,
+            "lon": -1.151341,
+            "reference": "UR3462",
+            "status": "current",
+            "type": "HV"
+          },
+          {
+            "area": "PO12 4SS",
+            "lat": 50.805383,
+            "lon": -1.145971,
+            "reference": "UR3462",
+            "status": "current",
+            "type": "HV"
+          },
+          {
+            "area": "PO12 4ST",
+            "lat": 50.805282,
+            "lon": -1.146952,
+            "reference": "UR3462",
+            "status": "current",
+            "type": "HV"
+          },
+          {
+            "area": "PO12 4SU",
+            "lat": 50.805915,
+            "lon": -1.149779,
+            "reference": "UR3462",
+            "status": "current",
+            "type": "HV"
+          },
+          {
+            "area": "PO12 4SW",
+            "lat": 50.805817,
+            "lon": -1.145027,
+            "reference": "UR3462",
+            "status": "current",
+            "type": "HV"
+          }
+        ],
+        "startedAt": null,
+        "restoreAt": null,
+        "restoreAtText": "",
+        "updatedAt": null,
+        "officialUrl": "https://powertrack.ssen.co.uk/powertrack",
+        "locationQuality": "published_point",
+        "rawRecordCount": 11,
+        "coordinateSpreadKm": 0.823
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ssen:current:ur3389",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.4883209,
+          56.4084576
+        ]
+      },
+      "properties": {
+        "providerId": "ssen",
+        "provider": "SSEN Distribution",
+        "feedIds": [
+          "live"
+        ],
+        "reference": "UR3389",
         "category": "current",
         "status": "current",
         "type": "LV",
@@ -76,59 +451,59 @@
           "Published incident location"
         ],
         "postcodes": [
-          "UB8 2QE",
-          "UB8 2QF",
-          "UB8 2QJ",
-          "UB8 2XA",
-          "UB8 2XD",
-          "UB8 2YU"
+          "PA34 4LS",
+          "PA34 4NA",
+          "PA34 4NB",
+          "PA34 4PD",
+          "PA34 4PG",
+          "PA34 4SB"
         ],
         "groupedLocations": [
           {
-            "area": "UB8 2QE",
-            "lat": 51.539053,
-            "lon": -0.490825,
-            "reference": "UP4511",
+            "area": "PA34 4LS",
+            "lat": 56.410832,
+            "lon": -5.480749,
+            "reference": "UR3389",
             "status": "current",
             "type": "LV"
           },
           {
-            "area": "UB8 2QF",
-            "lat": 51.539784,
-            "lon": -0.491046,
-            "reference": "UP4511",
+            "area": "PA34 4NA",
+            "lat": 56.409348,
+            "lon": -5.480111,
+            "reference": "UR3389",
             "status": "current",
             "type": "LV"
           },
           {
-            "area": "UB8 2QJ",
-            "lat": 51.539124,
-            "lon": -0.491486,
-            "reference": "UP4511",
+            "area": "PA34 4NB",
+            "lat": 56.407764,
+            "lon": -5.482074,
+            "reference": "UR3389",
             "status": "current",
             "type": "LV"
           },
           {
-            "area": "UB8 2XA",
-            "lat": 51.540102,
-            "lon": -0.490646,
-            "reference": "UP4511",
+            "area": "PA34 4PD",
+            "lat": 56.408443,
+            "lon": -5.488299,
+            "reference": "UR3389",
             "status": "current",
             "type": "LV"
           },
           {
-            "area": "UB8 2XD",
-            "lat": 51.539765,
-            "lon": -0.490268,
-            "reference": "UP4511",
+            "area": "PA34 4PG",
+            "lat": 56.406234,
+            "lon": -5.488534,
+            "reference": "UR3389",
             "status": "current",
             "type": "LV"
           },
           {
-            "area": "UB8 2YU",
-            "lat": 51.525074,
-            "lon": -0.487683,
-            "reference": "UP4511",
+            "area": "PA34 4SB",
+            "lat": 56.398921,
+            "lon": -5.470436,
+            "reference": "UR3389",
             "status": "current",
             "type": "LV"
           }
@@ -140,17 +515,17 @@
         "officialUrl": "https://powertrack.ssen.co.uk/powertrack",
         "locationQuality": "published_point",
         "rawRecordCount": 6,
-        "coordinateSpreadKm": 1.355
+        "coordinateSpreadKm": 1.128
       }
     },
     {
       "type": "Feature",
-      "id": "ssen:current:up4510",
+      "id": "ssen:current:ur3402",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.4893709,
-          51.5409024
+          -3.2022889,
+          57.528916
         ]
       },
       "properties": {
@@ -159,7 +534,182 @@
         "feedIds": [
           "live"
         ],
-        "reference": "UP4510",
+        "reference": "UR3402",
+        "category": "current",
+        "status": "current",
+        "type": "HV",
+        "area": "Published incident location",
+        "areas": [
+          "Published incident location"
+        ],
+        "postcodes": [
+          "AB38 7AG",
+          "AB38 7BD",
+          "AB38 7BU"
+        ],
+        "groupedLocations": [
+          {
+            "area": "AB38 7AG",
+            "lat": 57.546103,
+            "lon": -3.220131,
+            "reference": "UR3402",
+            "status": "current",
+            "type": "HV"
+          },
+          {
+            "area": "AB38 7BD",
+            "lat": 57.528901,
+            "lon": -3.202288,
+            "reference": "UR3402",
+            "status": "current",
+            "type": "HV"
+          },
+          {
+            "area": "AB38 7BU",
+            "lat": 57.530747,
+            "lon": -3.200913,
+            "reference": "UR3402",
+            "status": "current",
+            "type": "HV"
+          }
+        ],
+        "startedAt": null,
+        "restoreAt": null,
+        "restoreAtText": "",
+        "updatedAt": null,
+        "officialUrl": "https://powertrack.ssen.co.uk/powertrack",
+        "locationQuality": "published_point",
+        "rawRecordCount": 3,
+        "coordinateSpreadKm": 1.414
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ssen:current:ur3367",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.709848099999999,
+          56.2050353
+        ]
+      },
+      "properties": {
+        "providerId": "ssen",
+        "provider": "SSEN Distribution",
+        "feedIds": [
+          "live"
+        ],
+        "reference": "UR3367",
+        "category": "current",
+        "status": "current",
+        "type": "HV",
+        "area": "Published incident location",
+        "areas": [
+          "Published incident location"
+        ],
+        "postcodes": [
+          "G83 7AA",
+          "G83 7DA",
+          "G83 7DB",
+          "G83 7DD",
+          "G83 7DE",
+          "G83 7DF",
+          "G83 7DG",
+          "G83 7DN"
+        ],
+        "groupedLocations": [
+          {
+            "area": "G83 7AA",
+            "lat": 56.201869,
+            "lon": -4.744551,
+            "reference": "UR3367",
+            "status": "current",
+            "type": "HV"
+          },
+          {
+            "area": "G83 7DA",
+            "lat": 56.202817,
+            "lon": -4.72364,
+            "reference": "UR3367",
+            "status": "current",
+            "type": "HV"
+          },
+          {
+            "area": "G83 7DB",
+            "lat": 56.204083,
+            "lon": -4.717618,
+            "reference": "UR3367",
+            "status": "current",
+            "type": "HV"
+          },
+          {
+            "area": "G83 7DD",
+            "lat": 56.204912,
+            "lon": -4.712614,
+            "reference": "UR3367",
+            "status": "current",
+            "type": "HV"
+          },
+          {
+            "area": "G83 7DE",
+            "lat": 56.205026,
+            "lon": -4.709832,
+            "reference": "UR3367",
+            "status": "current",
+            "type": "HV"
+          },
+          {
+            "area": "G83 7DF",
+            "lat": 56.205091,
+            "lon": -4.710594,
+            "reference": "UR3367",
+            "status": "current",
+            "type": "HV"
+          },
+          {
+            "area": "G83 7DG",
+            "lat": 56.206074,
+            "lon": -4.706745,
+            "reference": "UR3367",
+            "status": "current",
+            "type": "HV"
+          },
+          {
+            "area": "G83 7DN",
+            "lat": 56.219168,
+            "lon": -4.698183,
+            "reference": "UR3367",
+            "status": "current",
+            "type": "HV"
+          }
+        ],
+        "startedAt": null,
+        "restoreAt": null,
+        "restoreAtText": "",
+        "updatedAt": null,
+        "officialUrl": "https://powertrack.ssen.co.uk/powertrack",
+        "locationQuality": "published_point",
+        "rawRecordCount": 8,
+        "coordinateSpreadKm": 1.86
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ssen:current:ur3344",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.5014989,
+          51.4618101
+        ]
+      },
+      "properties": {
+        "providerId": "ssen",
+        "provider": "SSEN Distribution",
+        "feedIds": [
+          "live"
+        ],
+        "reference": "UR3344",
         "category": "current",
         "status": "current",
         "type": "LV",
@@ -168,52 +718,126 @@
           "Published incident location"
         ],
         "postcodes": [
-          "SL0 0EB",
-          "UB8 2AB",
-          "UB8 2UL",
-          "UB8 2UR",
-          "UB8 2UX"
+          "TW19 6AQ",
+          "TW19 6AZ",
+          "TW19 6BB",
+          "TW19 6BT"
         ],
         "groupedLocations": [
           {
-            "area": "SL0 0EB",
-            "lat": 51.540468,
-            "lon": -0.498824,
-            "reference": "UP4510",
+            "area": "TW19 6AQ",
+            "lat": 51.461811,
+            "lon": -0.50148,
+            "reference": "UR3344",
             "status": "current",
             "type": "LV"
           },
           {
-            "area": "UB8 2AB",
-            "lat": 51.540668,
-            "lon": -0.490555,
-            "reference": "UP4510",
+            "area": "TW19 6AZ",
+            "lat": 51.462716,
+            "lon": -0.504084,
+            "reference": "UR3344",
             "status": "current",
             "type": "LV"
           },
           {
-            "area": "UB8 2UL",
-            "lat": 51.540904,
-            "lon": -0.48935,
-            "reference": "UP4510",
+            "area": "TW19 6BB",
+            "lat": 51.461666,
+            "lon": -0.503514,
+            "reference": "UR3344",
             "status": "current",
             "type": "LV"
           },
           {
-            "area": "UB8 2UR",
-            "lat": 51.540961,
-            "lon": -0.490949,
-            "reference": "UP4510",
+            "area": "TW19 6BT",
+            "lat": 51.464028,
+            "lon": -0.503293,
+            "reference": "UR3344",
             "status": "current",
             "type": "LV"
+          }
+        ],
+        "startedAt": null,
+        "restoreAt": null,
+        "restoreAtText": "",
+        "updatedAt": null,
+        "officialUrl": "https://powertrack.ssen.co.uk/powertrack",
+        "locationQuality": "published_point",
+        "rawRecordCount": 4,
+        "coordinateSpreadKm": 0.164
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ssen:current:ur3331",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.3544555,
+          51.4599406
+        ]
+      },
+      "properties": {
+        "providerId": "ssen",
+        "provider": "SSEN Distribution",
+        "feedIds": [
+          "live"
+        ],
+        "reference": "UR3331",
+        "category": "current",
+        "status": "current",
+        "type": "HV",
+        "area": "Published incident location",
+        "areas": [
+          "Published incident location"
+        ],
+        "postcodes": [
+          "RG20 8BD",
+          "RG20 8RD",
+          "RG20 8RE",
+          "RG20 8RG",
+          "RG20 8RH"
+        ],
+        "groupedLocations": [
+          {
+            "area": "RG20 8BD",
+            "lat": 51.45994,
+            "lon": -1.354438,
+            "reference": "UR3331",
+            "status": "current",
+            "type": "HV"
           },
           {
-            "area": "UB8 2UX",
-            "lat": 51.541696,
-            "lon": -0.488661,
-            "reference": "UP4510",
+            "area": "RG20 8RD",
+            "lat": 51.473018,
+            "lon": -1.368378,
+            "reference": "UR3331",
             "status": "current",
-            "type": "LV"
+            "type": "HV"
+          },
+          {
+            "area": "RG20 8RE",
+            "lat": 51.468227,
+            "lon": -1.376981,
+            "reference": "UR3331",
+            "status": "current",
+            "type": "HV"
+          },
+          {
+            "area": "RG20 8RG",
+            "lat": 51.465859,
+            "lon": -1.373055,
+            "reference": "UR3331",
+            "status": "current",
+            "type": "HV"
+          },
+          {
+            "area": "RG20 8RH",
+            "lat": 51.463198,
+            "lon": -1.376575,
+            "reference": "UR3331",
+            "status": "current",
+            "type": "HV"
           }
         ],
         "startedAt": null,
@@ -223,17 +847,17 @@
         "officialUrl": "https://powertrack.ssen.co.uk/powertrack",
         "locationQuality": "published_point",
         "rawRecordCount": 5,
-        "coordinateSpreadKm": 0.498
+        "coordinateSpreadKm": 1.267
       }
     },
     {
       "type": "Feature",
-      "id": "ssen:current:up4473",
+      "id": "ssen:current:ur3306",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -3.9058397,
-          57.7592192
+          -0.6784955,
+          51.0626279
         ]
       },
       "properties": {
@@ -242,7 +866,7 @@
         "feedIds": [
           "live"
         ],
-        "reference": "UP4473",
+        "reference": "UR3306",
         "category": "current",
         "status": "current",
         "type": "HV",
@@ -251,420 +875,275 @@
           "Published incident location"
         ],
         "postcodes": [
-          "IV19 1AT",
-          "IV19 1DZ",
-          "IV20 1SF",
-          "IV20 1SP",
-          "IV20 1SW",
-          "IV20 1TN",
-          "IV20 1TX",
-          "IV20 1TY",
-          "IV20 1TZ",
-          "IV20 1UA",
-          "IV20 1UB",
-          "IV20 1UD",
-          "IV20 1UE",
-          "IV20 1UF",
-          "IV20 1UG",
-          "IV20 1UH",
-          "IV20 1UJ",
-          "IV20 1UL",
-          "IV20 1UN",
-          "IV20 1UP",
-          "IV20 1UQ",
-          "IV20 1UR",
-          "IV20 1UT",
-          "IV20 1UU",
-          "IV20 1UW",
-          "IV20 1UX",
-          "IV20 1UY",
-          "IV20 1UZ",
-          "IV20 1WN",
-          "IV20 1WP",
-          "IV20 1XA",
-          "IV20 1XB",
-          "IV20 1XD",
-          "IV20 1XE",
-          "IV20 1XF",
-          "IV20 1XG",
-          "IV20 1XN",
-          "IV20 1XP",
-          "IV20 1XQ",
-          "IV20 1XR",
-          "IV20 1XS",
-          "IV20 1XT",
-          "IV20 1XU",
-          "IV20 1XW",
-          "IV20 1XX",
-          "IV20 1XY",
-          "IV20 1XZ"
+          "GU27 3BN",
+          "GU27 3BP",
+          "GU27 3BS",
+          "GU27 3BT",
+          "GU27 3BU",
+          "GU27 3BW",
+          "GU27 3BX",
+          "GU27 3BY",
+          "GU27 3DJ",
+          "GU27 3DN",
+          "GU27 3DR",
+          "GU27 3DW",
+          "GU27 3FL",
+          "GU27 3LB",
+          "GU27 3LW",
+          "GU28 9DU",
+          "GU28 9DX",
+          "GU28 9DY",
+          "GU28 9DZ",
+          "GU28 9EA",
+          "GU28 9EP",
+          "GU28 9ES",
+          "GU28 9ET",
+          "GU28 9EU",
+          "GU28 9EW",
+          "GU28 9EX",
+          "GU28 9EY",
+          "GU28 9EZ",
+          "GU28 9HA",
+          "GU28 9HB"
         ],
         "groupedLocations": [
           {
-            "area": "IV19 1AT",
-            "lat": 57.809827,
-            "lon": -4.05445,
-            "reference": "UP4473",
+            "area": "GU27 3BN",
+            "lat": 51.062623,
+            "lon": -0.678475,
+            "reference": "UR3306",
             "status": "current",
             "type": "HV"
           },
           {
-            "area": "IV19 1DZ",
-            "lat": 57.812292,
-            "lon": -4.055348,
-            "reference": "UP4473",
+            "area": "GU27 3BP",
+            "lat": 51.043207,
+            "lon": -0.685618,
+            "reference": "UR3306",
             "status": "current",
             "type": "HV"
           },
           {
-            "area": "IV20 1SF",
-            "lat": 57.820523,
-            "lon": -3.91652,
-            "reference": "UP4473",
+            "area": "GU27 3BS",
+            "lat": 51.058443,
+            "lon": -0.696231,
+            "reference": "UR3306",
             "status": "current",
             "type": "HV"
           },
           {
-            "area": "IV20 1SP",
-            "lat": 57.757852,
-            "lon": -3.907384,
-            "reference": "UP4473",
+            "area": "GU27 3BT",
+            "lat": 51.048723,
+            "lon": -0.687502,
+            "reference": "UR3306",
             "status": "current",
             "type": "HV"
           },
           {
-            "area": "IV20 1SW",
-            "lat": 57.759205,
-            "lon": -3.905841,
-            "reference": "UP4473",
+            "area": "GU27 3BU",
+            "lat": 51.049671,
+            "lon": -0.685421,
+            "reference": "UR3306",
             "status": "current",
             "type": "HV"
           },
           {
-            "area": "IV20 1TN",
-            "lat": 57.788197,
-            "lon": -3.899901,
-            "reference": "UP4473",
+            "area": "GU27 3BW",
+            "lat": 51.05063,
+            "lon": -0.6804,
+            "reference": "UR3306",
             "status": "current",
             "type": "HV"
           },
           {
-            "area": "IV20 1TX",
-            "lat": 57.754023,
-            "lon": -3.913451,
-            "reference": "UP4473",
+            "area": "GU27 3BX",
+            "lat": 51.044362,
+            "lon": -0.678738,
+            "reference": "UR3306",
             "status": "current",
             "type": "HV"
           },
           {
-            "area": "IV20 1TY",
-            "lat": 57.754032,
-            "lon": -3.914644,
-            "reference": "UP4473",
+            "area": "GU27 3BY",
+            "lat": 51.055004,
+            "lon": -0.672713,
+            "reference": "UR3306",
             "status": "current",
             "type": "HV"
           },
           {
-            "area": "IV20 1TZ",
-            "lat": 57.75458,
-            "lon": -3.912875,
-            "reference": "UP4473",
+            "area": "GU27 3DJ",
+            "lat": 51.076545,
+            "lon": -0.715708,
+            "reference": "UR3306",
             "status": "current",
             "type": "HV"
           },
           {
-            "area": "IV20 1UA",
-            "lat": 57.757856,
-            "lon": -3.90651,
-            "reference": "UP4473",
+            "area": "GU27 3DN",
+            "lat": 51.077081,
+            "lon": -0.720375,
+            "reference": "UR3306",
             "status": "current",
             "type": "HV"
           },
           {
-            "area": "IV20 1UB",
-            "lat": 57.758047,
-            "lon": -3.905192,
-            "reference": "UP4473",
+            "area": "GU27 3DR",
+            "lat": 51.049471,
+            "lon": -0.692489,
+            "reference": "UR3306",
             "status": "current",
             "type": "HV"
           },
           {
-            "area": "IV20 1UD",
-            "lat": 57.756758,
-            "lon": -3.910822,
-            "reference": "UP4473",
+            "area": "GU27 3DW",
+            "lat": 51.076247,
+            "lon": -0.714003,
+            "reference": "UR3306",
             "status": "current",
             "type": "HV"
           },
           {
-            "area": "IV20 1UE",
-            "lat": 57.75621,
-            "lon": -3.910238,
-            "reference": "UP4473",
+            "area": "GU27 3FL",
+            "lat": 51.054884,
+            "lon": -0.685188,
+            "reference": "UR3306",
             "status": "current",
             "type": "HV"
           },
           {
-            "area": "IV20 1UF",
-            "lat": 57.755705,
-            "lon": -3.910934,
-            "reference": "UP4473",
+            "area": "GU27 3LB",
+            "lat": 51.063887,
+            "lon": -0.703813,
+            "reference": "UR3306",
             "status": "current",
             "type": "HV"
           },
           {
-            "area": "IV20 1UG",
-            "lat": 57.756215,
-            "lon": -3.911062,
-            "reference": "UP4473",
+            "area": "GU27 3LW",
+            "lat": 51.063181,
+            "lon": -0.718076,
+            "reference": "UR3306",
             "status": "current",
             "type": "HV"
           },
           {
-            "area": "IV20 1UH",
-            "lat": 57.755907,
-            "lon": -3.911836,
-            "reference": "UP4473",
+            "area": "GU28 9DU",
+            "lat": 51.021028,
+            "lon": -0.682153,
+            "reference": "UR3306",
             "status": "current",
             "type": "HV"
           },
           {
-            "area": "IV20 1UJ",
-            "lat": 57.755578,
-            "lon": -3.912222,
-            "reference": "UP4473",
+            "area": "GU28 9DX",
+            "lat": 51.024173,
+            "lon": -0.681922,
+            "reference": "UR3306",
             "status": "current",
             "type": "HV"
           },
           {
-            "area": "IV20 1UL",
-            "lat": 57.756376,
-            "lon": -3.913541,
-            "reference": "UP4473",
+            "area": "GU28 9DY",
+            "lat": 51.023519,
+            "lon": -0.69262,
+            "reference": "UR3306",
             "status": "current",
             "type": "HV"
           },
           {
-            "area": "IV20 1UN",
-            "lat": 57.755378,
-            "lon": -3.913001,
-            "reference": "UP4473",
+            "area": "GU28 9DZ",
+            "lat": 51.022829,
+            "lon": -0.701679,
+            "reference": "UR3306",
             "status": "current",
             "type": "HV"
           },
           {
-            "area": "IV20 1UP",
-            "lat": 57.754868,
-            "lon": -3.915798,
-            "reference": "UP4473",
+            "area": "GU28 9EA",
+            "lat": 51.018548,
+            "lon": -0.698377,
+            "reference": "UR3306",
             "status": "current",
             "type": "HV"
           },
           {
-            "area": "IV20 1UQ",
-            "lat": 57.755725,
-            "lon": -3.913188,
-            "reference": "UP4473",
+            "area": "GU28 9EP",
+            "lat": 51.040302,
+            "lon": -0.655546,
+            "reference": "UR3306",
             "status": "current",
             "type": "HV"
           },
           {
-            "area": "IV20 1UR",
-            "lat": 57.752547,
-            "lon": -3.918397,
-            "reference": "UP4473",
+            "area": "GU28 9ES",
+            "lat": 51.033517,
+            "lon": -0.663729,
+            "reference": "UR3306",
             "status": "current",
             "type": "HV"
           },
           {
-            "area": "IV20 1UT",
-            "lat": 57.749369,
-            "lon": -3.919993,
-            "reference": "UP4473",
+            "area": "GU28 9ET",
+            "lat": 51.035425,
+            "lon": -0.664672,
+            "reference": "UR3306",
             "status": "current",
             "type": "HV"
           },
           {
-            "area": "IV20 1UU",
-            "lat": 57.750303,
-            "lon": -3.919438,
-            "reference": "UP4473",
+            "area": "GU28 9EU",
+            "lat": 51.04062,
+            "lon": -0.665978,
+            "reference": "UR3306",
             "status": "current",
             "type": "HV"
           },
           {
-            "area": "IV20 1UW",
-            "lat": 57.754225,
-            "lon": -3.915579,
-            "reference": "UP4473",
+            "area": "GU28 9EW",
+            "lat": 51.049693,
+            "lon": -0.658056,
+            "reference": "UR3306",
             "status": "current",
             "type": "HV"
           },
           {
-            "area": "IV20 1UX",
-            "lat": 57.749994,
-            "lon": -3.920262,
-            "reference": "UP4473",
+            "area": "GU28 9EX",
+            "lat": 51.030011,
+            "lon": -0.678062,
+            "reference": "UR3306",
             "status": "current",
             "type": "HV"
           },
           {
-            "area": "IV20 1UY",
-            "lat": 57.759695,
-            "lon": -3.902522,
-            "reference": "UP4473",
+            "area": "GU28 9EY",
+            "lat": 51.029,
+            "lon": -0.680986,
+            "reference": "UR3306",
             "status": "current",
             "type": "HV"
           },
           {
-            "area": "IV20 1UZ",
-            "lat": 57.760928,
-            "lon": -3.90062,
-            "reference": "UP4473",
+            "area": "GU28 9EZ",
+            "lat": 51.032365,
+            "lon": -0.681076,
+            "reference": "UR3306",
             "status": "current",
             "type": "HV"
           },
           {
-            "area": "IV20 1WN",
-            "lat": 57.781753,
-            "lon": -3.918518,
-            "reference": "UP4473",
+            "area": "GU28 9HA",
+            "lat": 51.037681,
+            "lon": -0.678072,
+            "reference": "UR3306",
             "status": "current",
             "type": "HV"
           },
           {
-            "area": "IV20 1XA",
-            "lat": 57.762826,
-            "lon": -3.898669,
-            "reference": "UP4473",
-            "status": "current",
-            "type": "HV"
-          },
-          {
-            "area": "IV20 1XB",
-            "lat": 57.76359,
-            "lon": -3.897415,
-            "reference": "UP4473",
-            "status": "current",
-            "type": "HV"
-          },
-          {
-            "area": "IV20 1XD",
-            "lat": 57.763517,
-            "lon": -3.896873,
-            "reference": "UP4473",
-            "status": "current",
-            "type": "HV"
-          },
-          {
-            "area": "IV20 1XE",
-            "lat": 57.765644,
-            "lon": -3.895825,
-            "reference": "UP4473",
-            "status": "current",
-            "type": "HV"
-          },
-          {
-            "area": "IV20 1XF",
-            "lat": 57.766116,
-            "lon": -3.896135,
-            "reference": "UP4473",
-            "status": "current",
-            "type": "HV"
-          },
-          {
-            "area": "IV20 1XG",
-            "lat": 57.764686,
-            "lon": -3.8968,
-            "reference": "UP4473",
-            "status": "current",
-            "type": "HV"
-          },
-          {
-            "area": "IV20 1XN",
-            "lat": 57.754409,
-            "lon": -3.928311,
-            "reference": "UP4473",
-            "status": "current",
-            "type": "HV"
-          },
-          {
-            "area": "IV20 1XP",
-            "lat": 57.773266,
-            "lon": -3.899823,
-            "reference": "UP4473",
-            "status": "current",
-            "type": "HV"
-          },
-          {
-            "area": "IV20 1XQ",
-            "lat": 57.74649,
-            "lon": -3.920866,
-            "reference": "UP4473",
-            "status": "current",
-            "type": "HV"
-          },
-          {
-            "area": "IV20 1XR",
-            "lat": 57.761156,
-            "lon": -3.902196,
-            "reference": "UP4473",
-            "status": "current",
-            "type": "HV"
-          },
-          {
-            "area": "IV20 1XS",
-            "lat": 57.760841,
-            "lon": -3.903978,
-            "reference": "UP4473",
-            "status": "current",
-            "type": "HV"
-          },
-          {
-            "area": "IV20 1XT",
-            "lat": 57.754043,
-            "lon": -3.918057,
-            "reference": "UP4473",
-            "status": "current",
-            "type": "HV"
-          },
-          {
-            "area": "IV20 1XU",
-            "lat": 57.755156,
-            "lon": -3.916939,
-            "reference": "UP4473",
-            "status": "current",
-            "type": "HV"
-          },
-          {
-            "area": "IV20 1XW",
-            "lat": 57.764191,
-            "lon": -3.927824,
-            "reference": "UP4473",
-            "status": "current",
-            "type": "HV"
-          },
-          {
-            "area": "IV20 1XX",
-            "lat": 57.756826,
-            "lon": -3.914036,
-            "reference": "UP4473",
-            "status": "current",
-            "type": "HV"
-          },
-          {
-            "area": "IV20 1XY",
-            "lat": 57.756682,
-            "lon": -3.915238,
-            "reference": "UP4473",
-            "status": "current",
-            "type": "HV"
-          },
-          {
-            "area": "IV20 1XZ",
-            "lat": 57.751697,
-            "lon": -3.919932,
-            "reference": "UP4473",
+            "area": "GU28 9HB",
+            "lat": 51.03731,
+            "lon": -0.66198,
+            "reference": "UR3306",
             "status": "current",
             "type": "HV"
           }
@@ -675,18 +1154,18 @@
         "updatedAt": null,
         "officialUrl": "https://powertrack.ssen.co.uk/powertrack",
         "locationQuality": "published_point",
-        "rawRecordCount": 46,
-        "coordinateSpreadKm": 9.911
+        "rawRecordCount": 30,
+        "coordinateSpreadKm": 4.327
       }
     },
     {
       "type": "Feature",
-      "id": "ssen:current:up4410",
+      "id": "ssen:current:ur3296",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -4.4261414,
-          57.5951378
+          -1.3370133,
+          51.7117214
         ]
       },
       "properties": {
@@ -695,7 +1174,228 @@
         "feedIds": [
           "live"
         ],
-        "reference": "UP4410",
+        "reference": "UR3296",
+        "category": "current",
+        "status": "current",
+        "type": "HV",
+        "area": "Published incident location",
+        "areas": [
+          "Published incident location"
+        ],
+        "postcodes": [
+          "OX13 5PU",
+          "OX13 5PX",
+          "OX13 5PY",
+          "OX13 5PZ",
+          "OX13 5QA",
+          "OX13 5QD",
+          "OX13 5QE",
+          "OX13 5QJ"
+        ],
+        "groupedLocations": [
+          {
+            "area": "OX13 5PU",
+            "lat": 51.714048,
+            "lon": -1.33896,
+            "reference": "UR3296",
+            "status": "current",
+            "type": "HV"
+          },
+          {
+            "area": "OX13 5PX",
+            "lat": 51.713663,
+            "lon": -1.337649,
+            "reference": "UR3296",
+            "status": "current",
+            "type": "HV"
+          },
+          {
+            "area": "OX13 5PY",
+            "lat": 51.711726,
+            "lon": -1.336997,
+            "reference": "UR3296",
+            "status": "current",
+            "type": "HV"
+          },
+          {
+            "area": "OX13 5PZ",
+            "lat": 51.704981,
+            "lon": -1.3352,
+            "reference": "UR3296",
+            "status": "current",
+            "type": "HV"
+          },
+          {
+            "area": "OX13 5QA",
+            "lat": 51.703949,
+            "lon": -1.341973,
+            "reference": "UR3296",
+            "status": "current",
+            "type": "HV"
+          },
+          {
+            "area": "OX13 5QE",
+            "lat": 51.70299,
+            "lon": -1.345734,
+            "reference": "UR3296",
+            "status": "current",
+            "type": "HV"
+          },
+          {
+            "area": "OX13 5QJ",
+            "lat": 51.691124,
+            "lon": -1.369341,
+            "reference": "UR3296",
+            "status": "current",
+            "type": "HV"
+          }
+        ],
+        "startedAt": null,
+        "restoreAt": null,
+        "restoreAtText": "",
+        "updatedAt": null,
+        "officialUrl": "https://powertrack.ssen.co.uk/powertrack",
+        "locationQuality": "published_point",
+        "rawRecordCount": 7,
+        "coordinateSpreadKm": 2.426
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ssen:current:ur3281",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.1286447,
+          51.386591
+        ]
+      },
+      "properties": {
+        "providerId": "ssen",
+        "provider": "SSEN Distribution",
+        "feedIds": [
+          "live"
+        ],
+        "reference": "UR3281",
+        "category": "current",
+        "status": "current",
+        "type": "HV",
+        "area": "Published incident location",
+        "areas": [
+          "Published incident location"
+        ],
+        "postcodes": [
+          "RG7 4NS",
+          "RG7 4NT",
+          "RG7 4NU",
+          "RG7 4NX",
+          "RG7 4NY",
+          "RG7 4PA",
+          "RG7 4PB",
+          "RG7 4QH",
+          "RG7 4QL"
+        ],
+        "groupedLocations": [
+          {
+            "area": "RG7 4NS",
+            "lat": 51.386591,
+            "lon": -1.128625,
+            "reference": "UR3281",
+            "status": "current",
+            "type": "HV"
+          },
+          {
+            "area": "RG7 4NT",
+            "lat": 51.376944,
+            "lon": -1.127544,
+            "reference": "UR3281",
+            "status": "current",
+            "type": "HV"
+          },
+          {
+            "area": "RG7 4NU",
+            "lat": 51.387285,
+            "lon": -1.127621,
+            "reference": "UR3281",
+            "status": "current",
+            "type": "HV"
+          },
+          {
+            "area": "RG7 4NX",
+            "lat": 51.378101,
+            "lon": -1.125913,
+            "reference": "UR3281",
+            "status": "current",
+            "type": "HV"
+          },
+          {
+            "area": "RG7 4NY",
+            "lat": 51.382838,
+            "lon": -1.124529,
+            "reference": "UR3281",
+            "status": "current",
+            "type": "HV"
+          },
+          {
+            "area": "RG7 4PA",
+            "lat": 51.37191,
+            "lon": -1.121707,
+            "reference": "UR3281",
+            "status": "current",
+            "type": "HV"
+          },
+          {
+            "area": "RG7 4PB",
+            "lat": 51.3807,
+            "lon": -1.134514,
+            "reference": "UR3281",
+            "status": "current",
+            "type": "HV"
+          },
+          {
+            "area": "RG7 4QH",
+            "lat": 51.375117,
+            "lon": -1.114232,
+            "reference": "UR3281",
+            "status": "current",
+            "type": "HV"
+          },
+          {
+            "area": "RG7 4QL",
+            "lat": 51.373718,
+            "lon": -1.117017,
+            "reference": "UR3281",
+            "status": "current",
+            "type": "HV"
+          }
+        ],
+        "startedAt": null,
+        "restoreAt": null,
+        "restoreAtText": "",
+        "updatedAt": null,
+        "officialUrl": "https://powertrack.ssen.co.uk/powertrack",
+        "locationQuality": "published_point",
+        "rawRecordCount": 9,
+        "coordinateSpreadKm": 0.918
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ssen:current:ur3278",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.2543507,
+          51.4225799
+        ]
+      },
+      "properties": {
+        "providerId": "ssen",
+        "provider": "SSEN Distribution",
+        "feedIds": [
+          "live"
+        ],
+        "reference": "UR3278",
         "category": "current",
         "status": "current",
         "type": "LV",
@@ -704,23 +1404,23 @@
           "Published incident location"
         ],
         "postcodes": [
-          "IV15 9HL",
-          "IV15 9HN"
+          "RG18 9HT",
+          "RG18 9HX"
         ],
         "groupedLocations": [
           {
-            "area": "IV15 9HL",
-            "lat": 57.595462,
-            "lon": -4.426163,
-            "reference": "UP4410",
+            "area": "RG18 9HT",
+            "lat": 51.42258,
+            "lon": -1.254331,
+            "reference": "UR3278",
             "status": "current",
             "type": "LV"
           },
           {
-            "area": "IV15 9HN",
-            "lat": 57.595121,
-            "lon": -4.42614,
-            "reference": "UP4410",
+            "area": "RG18 9HX",
+            "lat": 51.423322,
+            "lon": -1.255139,
+            "reference": "UR3278",
             "status": "current",
             "type": "LV"
           }
@@ -732,17 +1432,17 @@
         "officialUrl": "https://powertrack.ssen.co.uk/powertrack",
         "locationQuality": "published_point",
         "rawRecordCount": 2,
-        "coordinateSpreadKm": 0.019
+        "coordinateSpreadKm": 0.05
       }
     },
     {
       "type": "Feature",
-      "id": "ssen:current:up4022",
+      "id": "ssen:current:ur3262",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -0.9053942,
-          51.52550489999999
+          -1.6580748,
+          51.76971959999999
         ]
       },
       "properties": {
@@ -751,117 +1451,7 @@
         "feedIds": [
           "live"
         ],
-        "reference": "UP4022",
-        "category": "current",
-        "status": "current",
-        "type": "LV",
-        "area": "Published incident location",
-        "areas": [
-          "Published incident location"
-        ],
-        "postcodes": [
-          "RG9 1ED",
-          "RG9 1EH",
-          "RG9 1NJ",
-          "RG9 1NL",
-          "RG9 1NN",
-          "RG9 1NQ",
-          "RG9 1NT",
-          "RG9 1NX"
-        ],
-        "groupedLocations": [
-          {
-            "area": "RG9 1ED",
-            "lat": 51.528491,
-            "lon": -0.900359,
-            "reference": "UP4022",
-            "status": "current",
-            "type": "LV"
-          },
-          {
-            "area": "RG9 1EH",
-            "lat": 51.528563,
-            "lon": -0.899463,
-            "reference": "UP4022",
-            "status": "current",
-            "type": "LV"
-          },
-          {
-            "area": "RG9 1NJ",
-            "lat": 51.527154,
-            "lon": -0.902553,
-            "reference": "UP4022",
-            "status": "current",
-            "type": "LV"
-          },
-          {
-            "area": "RG9 1NL",
-            "lat": 51.526467,
-            "lon": -0.901215,
-            "reference": "UP4022",
-            "status": "current",
-            "type": "LV"
-          },
-          {
-            "area": "RG9 1NN",
-            "lat": 51.525507,
-            "lon": -0.905375,
-            "reference": "UP4022",
-            "status": "current",
-            "type": "LV"
-          },
-          {
-            "area": "RG9 1NQ",
-            "lat": 51.526749,
-            "lon": -0.902577,
-            "reference": "UP4022",
-            "status": "current",
-            "type": "LV"
-          },
-          {
-            "area": "RG9 1NT",
-            "lat": 51.525871,
-            "lon": -0.900047,
-            "reference": "UP4022",
-            "status": "current",
-            "type": "LV"
-          },
-          {
-            "area": "RG9 1NX",
-            "lat": 51.524907,
-            "lon": -0.899811,
-            "reference": "UP4022",
-            "status": "current",
-            "type": "LV"
-          }
-        ],
-        "startedAt": null,
-        "restoreAt": null,
-        "restoreAtText": "",
-        "updatedAt": null,
-        "officialUrl": "https://powertrack.ssen.co.uk/powertrack",
-        "locationQuality": "published_point",
-        "rawRecordCount": 8,
-        "coordinateSpreadKm": 0.304
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "ssen:current:up4321",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -0.6105279,
-          51.5300356
-        ]
-      },
-      "properties": {
-        "providerId": "ssen",
-        "provider": "SSEN Distribution",
-        "feedIds": [
-          "live"
-        ],
-        "reference": "UP4321",
+        "reference": "UR3262",
         "category": "current",
         "status": "current",
         "type": "HV",
@@ -870,347 +1460,69 @@
           "Published incident location"
         ],
         "postcodes": [
-          "SL2 1AE",
-          "SL2 1AF",
-          "SL2 1AG",
-          "SL2 1AH",
-          "SL2 1AJ",
-          "SL2 1AL",
-          "SL2 1AN",
-          "SL2 1AP",
-          "SL2 1AQ",
-          "SL2 1AR",
-          "SL2 1AS",
-          "SL2 1AT",
-          "SL2 1AU",
-          "SL2 1AW",
-          "SL2 1AX",
-          "SL2 1AY",
-          "SL2 1AZ",
-          "SL2 1BA",
-          "SL2 1BB",
-          "SL2 1BD",
-          "SL2 1BE",
-          "SL2 1BF",
-          "SL2 1BH",
-          "SL2 1BJ",
-          "SL2 1BQ",
-          "SL2 1DP",
-          "SL2 1DR",
-          "SL2 1DS",
-          "SL2 1DT",
-          "SL2 1DU",
-          "SL2 1DX",
-          "SL2 1DY",
-          "SL2 1DZ",
-          "SL2 1EA",
-          "SL2 1EB",
-          "SL2 1ED",
-          "SL2 1EE",
-          "SL2 1EF"
+          "OX18 4JN",
+          "OX18 4JP",
+          "OX18 4JR",
+          "OX18 4JS",
+          "OX18 4JT",
+          "OX18 4JW",
+          "OX18 4JX",
+          "OX18 4LD"
         ],
         "groupedLocations": [
           {
-            "area": "SL2 1AE",
-            "lat": 51.527524,
-            "lon": -0.614652,
-            "reference": "UP4321",
+            "area": "OX18 4JN",
+            "lat": 51.768081,
+            "lon": -1.652291,
+            "reference": "UR3262",
             "status": "current",
             "type": "HV"
           },
           {
-            "area": "SL2 1AF",
-            "lat": 51.528146,
-            "lon": -0.614806,
-            "reference": "UP4321",
+            "area": "OX18 4JP",
+            "lat": 51.772947,
+            "lon": -1.655747,
+            "reference": "UR3262",
             "status": "current",
             "type": "HV"
           },
           {
-            "area": "SL2 1AG",
-            "lat": 51.528369,
-            "lon": -0.615362,
-            "reference": "UP4321",
+            "area": "OX18 4JR",
+            "lat": 51.773282,
+            "lon": -1.662774,
+            "reference": "UR3262",
             "status": "current",
             "type": "HV"
           },
           {
-            "area": "SL2 1AH",
-            "lat": 51.52954,
-            "lon": -0.614822,
-            "reference": "UP4321",
+            "area": "OX18 4JS",
+            "lat": 51.780667,
+            "lon": -1.663878,
+            "reference": "UR3262",
             "status": "current",
             "type": "HV"
           },
           {
-            "area": "SL2 1AJ",
-            "lat": 51.529564,
-            "lon": -0.615326,
-            "reference": "UP4321",
+            "area": "OX18 4JT",
+            "lat": 51.788489,
+            "lon": -1.676564,
+            "reference": "UR3262",
             "status": "current",
             "type": "HV"
           },
           {
-            "area": "SL2 1AL",
-            "lat": 51.52949,
-            "lon": -0.615847,
-            "reference": "UP4321",
+            "area": "OX18 4JW",
+            "lat": 51.769726,
+            "lon": -1.658061,
+            "reference": "UR3262",
             "status": "current",
             "type": "HV"
           },
           {
-            "area": "SL2 1AN",
-            "lat": 51.529977,
-            "lon": -0.612992,
-            "reference": "UP4321",
-            "status": "current",
-            "type": "HV"
-          },
-          {
-            "area": "SL2 1AP",
-            "lat": 51.530609,
-            "lon": -0.616202,
-            "reference": "UP4321",
-            "status": "current",
-            "type": "HV"
-          },
-          {
-            "area": "SL2 1AQ",
-            "lat": 51.528882,
-            "lon": -0.614683,
-            "reference": "UP4321",
-            "status": "current",
-            "type": "HV"
-          },
-          {
-            "area": "SL2 1AR",
-            "lat": 51.531914,
-            "lon": -0.616292,
-            "reference": "UP4321",
-            "status": "current",
-            "type": "HV"
-          },
-          {
-            "area": "SL2 1AS",
-            "lat": 51.531962,
-            "lon": -0.615815,
-            "reference": "UP4321",
-            "status": "current",
-            "type": "HV"
-          },
-          {
-            "area": "SL2 1AT",
-            "lat": 51.530793,
-            "lon": -0.615836,
-            "reference": "UP4321",
-            "status": "current",
-            "type": "HV"
-          },
-          {
-            "area": "SL2 1AU",
-            "lat": 51.531045,
-            "lon": -0.613507,
-            "reference": "UP4321",
-            "status": "current",
-            "type": "HV"
-          },
-          {
-            "area": "SL2 1AW",
-            "lat": 51.530405,
-            "lon": -0.613397,
-            "reference": "UP4321",
-            "status": "current",
-            "type": "HV"
-          },
-          {
-            "area": "SL2 1AX",
-            "lat": 51.530766,
-            "lon": -0.613501,
-            "reference": "UP4321",
-            "status": "current",
-            "type": "HV"
-          },
-          {
-            "area": "SL2 1AY",
-            "lat": 51.531725,
-            "lon": -0.613977,
-            "reference": "UP4321",
-            "status": "current",
-            "type": "HV"
-          },
-          {
-            "area": "SL2 1AZ",
-            "lat": 51.531477,
-            "lon": -0.613566,
-            "reference": "UP4321",
-            "status": "current",
-            "type": "HV"
-          },
-          {
-            "area": "SL2 1BA",
-            "lat": 51.532115,
-            "lon": -0.614268,
-            "reference": "UP4321",
-            "status": "current",
-            "type": "HV"
-          },
-          {
-            "area": "SL2 1BB",
-            "lat": 51.532461,
-            "lon": -0.613897,
-            "reference": "UP4321",
-            "status": "current",
-            "type": "HV"
-          },
-          {
-            "area": "SL2 1BD",
-            "lat": 51.532083,
-            "lon": -0.612394,
-            "reference": "UP4321",
-            "status": "current",
-            "type": "HV"
-          },
-          {
-            "area": "SL2 1BE",
-            "lat": 51.531518,
-            "lon": -0.610941,
-            "reference": "UP4321",
-            "status": "current",
-            "type": "HV"
-          },
-          {
-            "area": "SL2 1BF",
-            "lat": 51.532158,
-            "lon": -0.611888,
-            "reference": "UP4321",
-            "status": "current",
-            "type": "HV"
-          },
-          {
-            "area": "SL2 1BH",
-            "lat": 51.531497,
-            "lon": -0.611446,
-            "reference": "UP4321",
-            "status": "current",
-            "type": "HV"
-          },
-          {
-            "area": "SL2 1BJ",
-            "lat": 51.530792,
-            "lon": -0.611122,
-            "reference": "UP4321",
-            "status": "current",
-            "type": "HV"
-          },
-          {
-            "area": "SL2 1BQ",
-            "lat": 51.530831,
-            "lon": -0.610645,
-            "reference": "UP4321",
-            "status": "current",
-            "type": "HV"
-          },
-          {
-            "area": "SL2 1DP",
-            "lat": 51.52814,
-            "lon": -0.612731,
-            "reference": "UP4321",
-            "status": "current",
-            "type": "HV"
-          },
-          {
-            "area": "SL2 1DR",
-            "lat": 51.52786,
-            "lon": -0.612595,
-            "reference": "UP4321",
-            "status": "current",
-            "type": "HV"
-          },
-          {
-            "area": "SL2 1DS",
-            "lat": 51.528867,
-            "lon": -0.612636,
-            "reference": "UP4321",
-            "status": "current",
-            "type": "HV"
-          },
-          {
-            "area": "SL2 1DT",
-            "lat": 51.528573,
-            "lon": -0.612847,
-            "reference": "UP4321",
-            "status": "current",
-            "type": "HV"
-          },
-          {
-            "area": "SL2 1DU",
-            "lat": 51.529581,
-            "lon": -0.612917,
-            "reference": "UP4321",
-            "status": "current",
-            "type": "HV"
-          },
-          {
-            "area": "SL2 1DX",
-            "lat": 51.529336,
-            "lon": -0.612723,
-            "reference": "UP4321",
-            "status": "current",
-            "type": "HV"
-          },
-          {
-            "area": "SL2 1DY",
-            "lat": 51.530026,
-            "lon": -0.610987,
-            "reference": "UP4321",
-            "status": "current",
-            "type": "HV"
-          },
-          {
-            "area": "SL2 1DZ",
-            "lat": 51.530038,
-            "lon": -0.61051,
-            "reference": "UP4321",
-            "status": "current",
-            "type": "HV"
-          },
-          {
-            "area": "SL2 1EA",
-            "lat": 51.529335,
-            "lon": -0.610359,
-            "reference": "UP4321",
-            "status": "current",
-            "type": "HV"
-          },
-          {
-            "area": "SL2 1EB",
-            "lat": 51.528659,
-            "lon": -0.61025,
-            "reference": "UP4321",
-            "status": "current",
-            "type": "HV"
-          },
-          {
-            "area": "SL2 1ED",
-            "lat": 51.529277,
-            "lon": -0.610807,
-            "reference": "UP4321",
-            "status": "current",
-            "type": "HV"
-          },
-          {
-            "area": "SL2 1EE",
-            "lat": 51.528529,
-            "lon": -0.610701,
-            "reference": "UP4321",
-            "status": "current",
-            "type": "HV"
-          },
-          {
-            "area": "SL2 1EF",
-            "lat": 51.527376,
-            "lon": -0.610462,
-            "reference": "UP4321",
+            "area": "OX18 4JX",
+            "lat": 51.775878,
+            "lon": -1.688192,
+            "reference": "UR3262",
             "status": "current",
             "type": "HV"
           }
@@ -1221,8 +1533,555 @@
         "updatedAt": null,
         "officialUrl": "https://powertrack.ssen.co.uk/powertrack",
         "locationQuality": "published_point",
-        "rawRecordCount": 38,
-        "coordinateSpreadKm": 0.347
+        "rawRecordCount": 7,
+        "coordinateSpreadKm": 1.629
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ssen:current:ur3252",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.559409,
+          51.4866772
+        ]
+      },
+      "properties": {
+        "providerId": "ssen",
+        "provider": "SSEN Distribution",
+        "feedIds": [
+          "live"
+        ],
+        "reference": "UR3252",
+        "category": "current",
+        "status": "current",
+        "type": "LV",
+        "area": "Published incident location",
+        "areas": [
+          "Published incident location"
+        ],
+        "postcodes": [
+          "RG17 7TR",
+          "RG17 7TS"
+        ],
+        "groupedLocations": [
+          {
+            "area": "RG17 7TR",
+            "lat": 51.486677,
+            "lon": -1.559395,
+            "reference": "UR3252",
+            "status": "current",
+            "type": "LV"
+          },
+          {
+            "area": "RG17 7TS",
+            "lat": 51.487261,
+            "lon": -1.559317,
+            "reference": "UR3252",
+            "status": "current",
+            "type": "LV"
+          }
+        ],
+        "startedAt": null,
+        "restoreAt": null,
+        "restoreAtText": "",
+        "updatedAt": null,
+        "officialUrl": "https://powertrack.ssen.co.uk/powertrack",
+        "locationQuality": "published_point",
+        "rawRecordCount": 2,
+        "coordinateSpreadKm": 0.033
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ssen:current:ur3241",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.8146866,
+          51.87646969999999
+        ]
+      },
+      "properties": {
+        "providerId": "ssen",
+        "provider": "SSEN Distribution",
+        "feedIds": [
+          "live"
+        ],
+        "reference": "UR3241",
+        "category": "current",
+        "status": "current",
+        "type": "HV",
+        "area": "Published incident location",
+        "areas": [
+          "Published incident location"
+        ],
+        "postcodes": [
+          "GL54 3BJ",
+          "GL54 3BN",
+          "GL54 3BP",
+          "GL54 3BQ",
+          "GL54 3BW",
+          "GL54 3BY"
+        ],
+        "groupedLocations": [
+          {
+            "area": "GL54 3BJ",
+            "lat": 51.874605,
+            "lon": -1.813232,
+            "reference": "UR3241",
+            "status": "current",
+            "type": "HV"
+          },
+          {
+            "area": "GL54 3BN",
+            "lat": 51.876478,
+            "lon": -1.814677,
+            "reference": "UR3241",
+            "status": "current",
+            "type": "HV"
+          },
+          {
+            "area": "GL54 3BP",
+            "lat": 51.877901,
+            "lon": -1.821978,
+            "reference": "UR3241",
+            "status": "current",
+            "type": "HV"
+          },
+          {
+            "area": "GL54 3BQ",
+            "lat": 51.872424,
+            "lon": -1.821316,
+            "reference": "UR3241",
+            "status": "current",
+            "type": "HV"
+          },
+          {
+            "area": "GL54 3BW",
+            "lat": 51.876498,
+            "lon": -1.816434,
+            "reference": "UR3241",
+            "status": "current",
+            "type": "HV"
+          },
+          {
+            "area": "GL54 3BY",
+            "lat": 51.888973,
+            "lon": -1.81913,
+            "reference": "UR3241",
+            "status": "current",
+            "type": "HV"
+          }
+        ],
+        "startedAt": null,
+        "restoreAt": null,
+        "restoreAtText": "",
+        "updatedAt": null,
+        "officialUrl": "https://powertrack.ssen.co.uk/powertrack",
+        "locationQuality": "published_point",
+        "rawRecordCount": 6,
+        "coordinateSpreadKm": 1.244
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ssen:current:ur3237",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -1.9301464,
+          51.4763247
+        ]
+      },
+      "properties": {
+        "providerId": "ssen",
+        "provider": "SSEN Distribution",
+        "feedIds": [
+          "live"
+        ],
+        "reference": "UR3237",
+        "category": "current",
+        "status": "current",
+        "type": "LV",
+        "area": "Published incident location",
+        "areas": [
+          "Published incident location"
+        ],
+        "postcodes": [
+          "SN11 8ST"
+        ],
+        "groupedLocations": [
+          {
+            "area": "SN11 8ST",
+            "lat": 51.476323,
+            "lon": -1.930138,
+            "reference": "UR3237",
+            "status": "current",
+            "type": "LV"
+          }
+        ],
+        "startedAt": null,
+        "restoreAt": null,
+        "restoreAtText": "",
+        "updatedAt": null,
+        "officialUrl": "https://powertrack.ssen.co.uk/powertrack",
+        "locationQuality": "published_point",
+        "rawRecordCount": 1,
+        "coordinateSpreadKm": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ssen:current:ur3210",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.2734203000000001,
+          51.4995078
+        ]
+      },
+      "properties": {
+        "providerId": "ssen",
+        "provider": "SSEN Distribution",
+        "feedIds": [
+          "live"
+        ],
+        "reference": "UR3210",
+        "category": "current",
+        "status": "current",
+        "type": "LV",
+        "area": "Published incident location",
+        "areas": [
+          "Published incident location"
+        ],
+        "postcodes": [
+          "W3 8BL",
+          "W3 8DU"
+        ],
+        "groupedLocations": [
+          {
+            "area": "W3 8BL",
+            "lat": 51.499509,
+            "lon": -0.273398,
+            "reference": "UR3210",
+            "status": "current",
+            "type": "LV"
+          },
+          {
+            "area": "W3 8DU",
+            "lat": 51.498594,
+            "lon": -0.272352,
+            "reference": "UR3210",
+            "status": "current",
+            "type": "LV"
+          }
+        ],
+        "startedAt": null,
+        "restoreAt": null,
+        "restoreAtText": "",
+        "updatedAt": null,
+        "officialUrl": "https://powertrack.ssen.co.uk/powertrack",
+        "locationQuality": "published_point",
+        "rawRecordCount": 2,
+        "coordinateSpreadKm": 0.062
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ssen:current:ur3198",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.1714521,
+          51.4105542
+        ]
+      },
+      "properties": {
+        "providerId": "ssen",
+        "provider": "SSEN Distribution",
+        "feedIds": [
+          "live"
+        ],
+        "reference": "UR3198",
+        "category": "current",
+        "status": "current",
+        "type": "HV",
+        "area": "Published incident location",
+        "areas": [
+          "Published incident location"
+        ],
+        "postcodes": [
+          "SN13 9HP",
+          "SN13 9PR",
+          "SN13 9PS",
+          "SN13 9PT",
+          "SN13 9PU",
+          "SN13 9PX",
+          "SN13 9PY",
+          "SN13 9PZ",
+          "SN13 9QB",
+          "SN13 9QL",
+          "SN13 9QS"
+        ],
+        "groupedLocations": [
+          {
+            "area": "SN13 9HP",
+            "lat": 51.414748,
+            "lon": -2.167725,
+            "reference": "UR3198",
+            "status": "current",
+            "type": "HV"
+          },
+          {
+            "area": "SN13 9PR",
+            "lat": 51.411074,
+            "lon": -2.164749,
+            "reference": "UR3198",
+            "status": "current",
+            "type": "HV"
+          },
+          {
+            "area": "SN13 9PS",
+            "lat": 51.411323,
+            "lon": -2.166835,
+            "reference": "UR3198",
+            "status": "current",
+            "type": "HV"
+          },
+          {
+            "area": "SN13 9PT",
+            "lat": 51.410552,
+            "lon": -2.171448,
+            "reference": "UR3198",
+            "status": "current",
+            "type": "HV"
+          },
+          {
+            "area": "SN13 9PU",
+            "lat": 51.414369,
+            "lon": -2.168313,
+            "reference": "UR3198",
+            "status": "current",
+            "type": "HV"
+          },
+          {
+            "area": "SN13 9PX",
+            "lat": 51.415519,
+            "lon": -2.168864,
+            "reference": "UR3198",
+            "status": "current",
+            "type": "HV"
+          },
+          {
+            "area": "SN13 9PY",
+            "lat": 51.416741,
+            "lon": -2.169458,
+            "reference": "UR3198",
+            "status": "current",
+            "type": "HV"
+          },
+          {
+            "area": "SN13 9PZ",
+            "lat": 51.417295,
+            "lon": -2.166181,
+            "reference": "UR3198",
+            "status": "current",
+            "type": "HV"
+          },
+          {
+            "area": "SN13 9QB",
+            "lat": 51.424819,
+            "lon": -2.161304,
+            "reference": "UR3198",
+            "status": "current",
+            "type": "HV"
+          },
+          {
+            "area": "SN13 9QL",
+            "lat": 51.42379,
+            "lon": -2.157374,
+            "reference": "UR3198",
+            "status": "current",
+            "type": "HV"
+          },
+          {
+            "area": "SN13 9QS",
+            "lat": 51.414715,
+            "lon": -2.165323,
+            "reference": "UR3198",
+            "status": "current",
+            "type": "HV"
+          }
+        ],
+        "startedAt": null,
+        "restoreAt": null,
+        "restoreAtText": "",
+        "updatedAt": null,
+        "officialUrl": "https://powertrack.ssen.co.uk/powertrack",
+        "locationQuality": "published_point",
+        "rawRecordCount": 11,
+        "coordinateSpreadKm": 1.067
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ssen:current:ur3195",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -2.562744,
+          50.6684729
+        ]
+      },
+      "properties": {
+        "providerId": "ssen",
+        "provider": "SSEN Distribution",
+        "feedIds": [
+          "live"
+        ],
+        "reference": "UR3195",
+        "category": "current",
+        "status": "current",
+        "type": "HV",
+        "area": "Published incident location",
+        "areas": [
+          "Published incident location"
+        ],
+        "postcodes": [
+          "DT3 4HG",
+          "DT3 4HQ",
+          "DT3 4JE"
+        ],
+        "groupedLocations": [
+          {
+            "area": "DT3 4HG",
+            "lat": 50.668463,
+            "lon": -2.562743,
+            "reference": "UR3195",
+            "status": "current",
+            "type": "HV"
+          },
+          {
+            "area": "DT3 4HQ",
+            "lat": 50.661394,
+            "lon": -2.545864,
+            "reference": "UR3195",
+            "status": "current",
+            "type": "HV"
+          },
+          {
+            "area": "DT3 4JE",
+            "lat": 50.655619,
+            "lon": -2.551923,
+            "reference": "UR3195",
+            "status": "current",
+            "type": "HV"
+          }
+        ],
+        "startedAt": null,
+        "restoreAt": null,
+        "restoreAtText": "",
+        "updatedAt": null,
+        "officialUrl": "https://powertrack.ssen.co.uk/powertrack",
+        "locationQuality": "published_point",
+        "rawRecordCount": 3,
+        "coordinateSpreadKm": 0.984
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ssen:current:ur3185",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.749967,
+          55.6667713
+        ]
+      },
+      "properties": {
+        "providerId": "ssen",
+        "provider": "SSEN Distribution",
+        "feedIds": [
+          "live"
+        ],
+        "reference": "UR3185",
+        "category": "current",
+        "status": "current",
+        "type": "HV",
+        "area": "Published incident location",
+        "areas": [
+          "Published incident location"
+        ],
+        "postcodes": [
+          "PA41 7AD"
+        ],
+        "groupedLocations": [
+          {
+            "area": "PA41 7AD",
+            "lat": 55.666767,
+            "lon": -5.749928,
+            "reference": "UR3185",
+            "status": "current",
+            "type": "HV"
+          }
+        ],
+        "startedAt": null,
+        "restoreAt": null,
+        "restoreAtText": "",
+        "updatedAt": null,
+        "officialUrl": "https://powertrack.ssen.co.uk/powertrack",
+        "locationQuality": "published_point",
+        "rawRecordCount": 1,
+        "coordinateSpreadKm": 0
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "ssen:current:ur2375",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.4611746999999999,
+          51.5260766
+        ]
+      },
+      "properties": {
+        "providerId": "ssen",
+        "provider": "SSEN Distribution",
+        "feedIds": [
+          "live"
+        ],
+        "reference": "UR2375",
+        "category": "current",
+        "status": "current",
+        "type": "HV",
+        "area": "Published incident location",
+        "areas": [
+          "Published incident location"
+        ],
+        "postcodes": [
+          "UB8 3NN"
+        ],
+        "groupedLocations": [
+          {
+            "area": "UB8 3NN",
+            "lat": 51.526078,
+            "lon": -0.461155,
+            "reference": "UR2375",
+            "status": "current",
+            "type": "HV"
+          }
+        ],
+        "startedAt": null,
+        "restoreAt": null,
+        "restoreAtText": "",
+        "updatedAt": null,
+        "officialUrl": "https://powertrack.ssen.co.uk/powertrack",
+        "locationQuality": "published_point",
+        "rawRecordCount": 1,
+        "coordinateSpreadKm": 0
       }
     },
     {

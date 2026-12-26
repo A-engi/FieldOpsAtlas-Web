@@ -1,17 +1,17 @@
 {
   "type": "FeatureCollection",
   "provider": "nie",
-  "generatedAt": "2026-12-11T19:59:41.408Z",
+  "generatedAt": "2026-12-26T21:05:14.343Z",
   "stale": false,
   "features": [
     {
       "type": "Feature",
-      "id": "nie:current:5955322",
+      "id": "nie:current:5957522",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -5.799419795401353,
-          54.72134062081954
+          -6.280879871725238,
+          54.96253223144106
         ]
       },
       "properties": {
@@ -20,254 +20,29 @@
         "feedIds": [
           "live"
         ],
-        "reference": "5955322",
-        "category": "current",
-        "status": "A repair team has been assigned and will be on its way as soon as possible.",
-        "type": "Fault",
-        "area": "BT38 7 ;BT38 9",
-        "areas": [
-          "BT38 7 ;BT38 9"
-        ],
-        "postcodes": [],
-        "groupedLocations": [
-          {
-            "area": "BT38 7 ;BT38 9",
-            "lat": 54.72134062081954,
-            "lon": -5.799419795401353,
-            "reference": "5955322",
-            "status": "A repair team has been assigned and will be on its way as soon as possible.",
-            "type": "Fault"
-          }
-        ],
-        "startedAt": "2026-12-11T12:44:00.000Z",
-        "restoreAt": "2026-12-11T16:00:00.000Z",
-        "restoreAtText": "",
-        "updatedAt": "2026-12-11T19:58:00.000Z",
-        "officialUrl": "https://powercheck.nienetworks.co.uk/",
-        "locationQuality": "approximate_area",
-        "rawRecordCount": 1,
-        "coordinateSpreadKm": 0
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "nie:current:5955328",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -5.813365255705291,
-          54.51898642968067
-        ]
-      },
-      "properties": {
-        "providerId": "nie",
-        "provider": "NIE Networks",
-        "feedIds": [
-          "live"
-        ],
-        "reference": "5955328",
-        "category": "current",
-        "status": "A repair team has been assigned and will be on its way as soon as possible.",
-        "type": "Fault",
-        "area": "BT23 6",
-        "areas": [
-          "BT23 6"
-        ],
-        "postcodes": [],
-        "groupedLocations": [
-          {
-            "area": "BT23 6",
-            "lat": 54.51898642968067,
-            "lon": -5.813365255705291,
-            "reference": "5955328",
-            "status": "A repair team has been assigned and will be on its way as soon as possible.",
-            "type": "Fault"
-          }
-        ],
-        "startedAt": "2026-12-11T13:31:00.000Z",
-        "restoreAt": "2026-12-11T21:00:00.000Z",
-        "restoreAtText": "",
-        "updatedAt": "2026-12-11T19:58:00.000Z",
-        "officialUrl": "https://powercheck.nienetworks.co.uk/",
-        "locationQuality": "approximate_area",
-        "rawRecordCount": 1,
-        "coordinateSpreadKm": 0
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "nie:current:5955337",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -5.9748030182107605,
-          54.55244446242309
-        ]
-      },
-      "properties": {
-        "providerId": "nie",
-        "provider": "NIE Networks",
-        "feedIds": [
-          "live"
-        ],
-        "reference": "5955337",
-        "category": "current",
-        "status": "The repair team is working to resolve the problem.",
-        "type": "Fault",
-        "area": "BT10 0",
-        "areas": [
-          "BT10 0"
-        ],
-        "postcodes": [],
-        "groupedLocations": [
-          {
-            "area": "BT10 0",
-            "lat": 54.55244446242309,
-            "lon": -5.9748030182107605,
-            "reference": "5955337",
-            "status": "The repair team is working to resolve the problem.",
-            "type": "Fault"
-          }
-        ],
-        "startedAt": "2026-12-11T14:38:00.000Z",
-        "restoreAt": "2026-12-11T22:30:00.000Z",
-        "restoreAtText": "",
-        "updatedAt": "2026-12-11T19:58:00.000Z",
-        "officialUrl": "https://powercheck.nienetworks.co.uk/",
-        "locationQuality": "approximate_area",
-        "rawRecordCount": 1,
-        "coordinateSpreadKm": 0
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "nie:current:5955348",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -7.356839824324342,
-          54.720832011118844
-        ]
-      },
-      "properties": {
-        "providerId": "nie",
-        "provider": "NIE Networks",
-        "feedIds": [
-          "live"
-        ],
-        "reference": "5955348",
-        "category": "current",
-        "status": "The repair team is working to resolve the problem.",
-        "type": "Fault",
-        "area": "BT78 4 ;BT78 5 ;BT78 7 ;BT79 7 ;BT79 8 ;BT81 5",
-        "areas": [
-          "BT78 4 ;BT78 5 ;BT78 7 ;BT79 7 ;BT79 8 ;BT81 5"
-        ],
-        "postcodes": [],
-        "groupedLocations": [
-          {
-            "area": "BT78 4 ;BT78 5 ;BT78 7 ;BT79 7 ;BT79 8 ;BT81 5",
-            "lat": 54.720832011118844,
-            "lon": -7.356839824324342,
-            "reference": "5955348",
-            "status": "The repair team is working to resolve the problem.",
-            "type": "Fault"
-          }
-        ],
-        "startedAt": "2026-12-11T15:25:00.000Z",
-        "restoreAt": "2026-12-11T22:00:00.000Z",
-        "restoreAtText": "",
-        "updatedAt": "2026-12-11T19:58:00.000Z",
-        "officialUrl": "https://powercheck.nienetworks.co.uk/",
-        "locationQuality": "approximate_area",
-        "rawRecordCount": 1,
-        "coordinateSpreadKm": 0
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "nie:current:5955408",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -7.357099560999071,
-          54.72206220688802
-        ]
-      },
-      "properties": {
-        "providerId": "nie",
-        "provider": "NIE Networks",
-        "feedIds": [
-          "live"
-        ],
-        "reference": "5955408",
-        "category": "current",
-        "status": "The repair team is working to resolve the problem.",
-        "type": "Fault",
-        "area": "BT78 4",
-        "areas": [
-          "BT78 4"
-        ],
-        "postcodes": [],
-        "groupedLocations": [
-          {
-            "area": "BT78 4",
-            "lat": 54.72206220688802,
-            "lon": -7.357099560999071,
-            "reference": "5955408",
-            "status": "The repair team is working to resolve the problem.",
-            "type": "Fault"
-          }
-        ],
-        "startedAt": "2026-12-11T18:07:00.000Z",
-        "restoreAt": "2026-12-11T22:00:00.000Z",
-        "restoreAtText": "",
-        "updatedAt": "2026-12-11T19:58:00.000Z",
-        "officialUrl": "https://powercheck.nienetworks.co.uk/",
-        "locationQuality": "approximate_area",
-        "rawRecordCount": 1,
-        "coordinateSpreadKm": 0
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "nie:current:5955409",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -6.511408682036922,
-          54.27477252665043
-        ]
-      },
-      "properties": {
-        "providerId": "nie",
-        "provider": "NIE Networks",
-        "feedIds": [
-          "live"
-        ],
-        "reference": "5955409",
+        "reference": "5957522",
         "category": "current",
         "status": "Our repair team has arrived and is assessing the problem.",
         "type": "Fault",
-        "area": "BT60 1",
+        "area": "BT44 9",
         "areas": [
-          "BT60 1"
+          "BT44 9"
         ],
         "postcodes": [],
         "groupedLocations": [
           {
-            "area": "BT60 1",
-            "lat": 54.27477252665043,
-            "lon": -6.511408682036922,
-            "reference": "5955409",
+            "area": "BT44 9",
+            "lat": 54.96253223144106,
+            "lon": -6.280879871725238,
+            "reference": "5957522",
             "status": "Our repair team has arrived and is assessing the problem.",
             "type": "Fault"
           }
         ],
-        "startedAt": "2026-12-11T18:05:00.000Z",
-        "restoreAt": "2026-12-11T21:30:00.000Z",
+        "startedAt": "2026-12-26T14:09:00.000Z",
+        "restoreAt": "2026-12-26T17:30:00.000Z",
         "restoreAtText": "",
-        "updatedAt": "2026-12-11T19:58:00.000Z",
+        "updatedAt": "2026-12-26T21:04:00.000Z",
         "officialUrl": "https://powercheck.nienetworks.co.uk/",
         "locationQuality": "approximate_area",
         "rawRecordCount": 1,
@@ -276,12 +51,12 @@
     },
     {
       "type": "Feature",
-      "id": "nie:current:5955413",
+      "id": "nie:current:5957533",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -5.9229826912820975,
-          54.79819648982827
+          -6.730436069985339,
+          54.45936983332099
         ]
       },
       "properties": {
@@ -290,29 +65,29 @@
         "feedIds": [
           "live"
         ],
-        "reference": "5955413",
+        "reference": "5957533",
         "category": "current",
         "status": "A repair team has been assigned and will be on its way as soon as possible.",
         "type": "Fault",
-        "area": "BT39 9",
+        "area": "BT71 7",
         "areas": [
-          "BT39 9"
+          "BT71 7"
         ],
         "postcodes": [],
         "groupedLocations": [
           {
-            "area": "BT39 9",
-            "lat": 54.79819648982827,
-            "lon": -5.9229826912820975,
-            "reference": "5955413",
+            "area": "BT71 7",
+            "lat": 54.45936983332099,
+            "lon": -6.730436069985339,
+            "reference": "5957533",
             "status": "A repair team has been assigned and will be on its way as soon as possible.",
             "type": "Fault"
           }
         ],
-        "startedAt": "2026-12-11T18:37:00.000Z",
-        "restoreAt": "2026-12-11T22:00:00.000Z",
+        "startedAt": "2026-12-26T19:35:00.000Z",
+        "restoreAt": "2026-12-26T23:00:00.000Z",
         "restoreAtText": "",
-        "updatedAt": "2026-12-11T19:58:00.000Z",
+        "updatedAt": "2026-12-26T21:04:00.000Z",
         "officialUrl": "https://powercheck.nienetworks.co.uk/",
         "locationQuality": "approximate_area",
         "rawRecordCount": 1,
@@ -321,12 +96,12 @@
     },
     {
       "type": "Feature",
-      "id": "nie:current:5955414",
+      "id": "nie:current:5957536",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -5.89338104943247,
-          54.21409543300666
+          -6.614437720023705,
+          55.016002820709915
         ]
       },
       "properties": {
@@ -335,29 +110,29 @@
         "feedIds": [
           "live"
         ],
-        "reference": "5955414",
+        "reference": "5957536",
         "category": "current",
         "status": "A repair team has been assigned and will be on its way as soon as possible.",
         "type": "Fault",
-        "area": "BT27 6 ;BT33 0",
+        "area": "BT51 4",
         "areas": [
-          "BT27 6 ;BT33 0"
+          "BT51 4"
         ],
         "postcodes": [],
         "groupedLocations": [
           {
-            "area": "BT27 6 ;BT33 0",
-            "lat": 54.21409543300666,
-            "lon": -5.89338104943247,
-            "reference": "5955414",
+            "area": "BT51 4",
+            "lat": 55.016002820709915,
+            "lon": -6.614437720023705,
+            "reference": "5957536",
             "status": "A repair team has been assigned and will be on its way as soon as possible.",
             "type": "Fault"
           }
         ],
-        "startedAt": "2026-12-11T19:44:00.000Z",
-        "restoreAt": "2026-12-11T23:00:00.000Z",
+        "startedAt": "2026-12-26T19:57:00.000Z",
+        "restoreAt": "2026-12-26T23:00:00.000Z",
         "restoreAtText": "",
-        "updatedAt": "2026-12-11T19:58:00.000Z",
+        "updatedAt": "2026-12-26T21:04:00.000Z",
         "officialUrl": "https://powercheck.nienetworks.co.uk/",
         "locationQuality": "approximate_area",
         "rawRecordCount": 1,
